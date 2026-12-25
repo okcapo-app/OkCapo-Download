@@ -26,11 +26,11 @@ Dopo l'attivazione funziona anche senza internet. La chiave viene ricontrollata 
 ## Cosa fa
 
 - **Controlla:** più di sessanta controlli su componenti, Windows, salute, rete, giochi, mouse, tastiera e schermi. Mentre controlla guarda e basta, non cambia niente.
-- **Migliora:** propone le modifiche che servono a quel PC e spiega ognuna in parole semplici. Se scegli "Pensa a tutto tu" le fa da sola, e ricontrolla ogni settimana quando nessuno usa il PC. Altrimenti decidi tu quali fare. Si cambia in Impostazioni.
+- **Migliora:** propone le modifiche che servono a quel PC e spiega ognuna in parole semplici. Se scegli "Pensa a tutto tu" le fa da sola, e ricontrolla ogni giorno quando nessuno usa il PC. Altrimenti decidi tu quali fare. Si cambia in Impostazioni.
 - **Torna indietro:** prima di cambiare un'impostazione scrive com'era. Dalla pagina Cronologia si rimette tutto a posto, una voce alla volta o insieme.
 - **Aiuta quando giochi:** mette in silenzio i programmi in sottofondo e, se vuoi, chiude quelli che scegli tu. Quando esci li rimette normali.
 - **Prepara la scheda video:** se vuoi, imposta il driver NVIDIA per un gioco solo e, sui PC con due schede, fa usare quella potente. Si annulla.
-- **Guarda le impostazioni dei giochi:** le legge e dice cosa cambiare e perché. Cambia i file solo dei giochi che sa impostare, come FiveM, Minecraft, Fortnite e Rocket League: a gioco chiuso, se premi il pulsante o se hai scelto "Pensa a tutto tu", e si annulla.
+- **Guarda le impostazioni dei giochi:** le legge e dice cosa cambiare e perché. Cambia i file solo dei giochi che sa impostare, a gioco chiuso, e si annulla. Con "Pensa a tutto tu" imposta da sola FiveM, Minecraft, Fortnite e Rocket League; gli altri, come GTA V, Counter-Strike 2, Roblox e Fall Guys, solo se premi il pulsante.
 - **Ti accompagna nel BIOS:** guarda scheda, BIOS e processore e dice cosa conviene cambiare su quel PC, con i passi e un video da seguire sul telefono. Non cambia mai niente nel BIOS da sola.
 - **Mette le foto ai giochi:** usa quelle già sul PC e, se vuoi, prende dal negozio ufficiale quelle che mancano. Puoi anche sceglierne una tua.
 - **Misura:** conta gli FPS veri, nei giochi che lo permettono solo in partita e non nei menu, dice cosa frena il gioco, trova gli scatti e spiega il motivo probabile dei cali. Il ritardo dei comandi è una stima, e lo dice.
@@ -98,7 +98,7 @@ What it does and doesn't do:
 - Runs more than sixty read-only checks on hardware, Windows, health, network and games.
 - Suggests a small set of settings changes, explains each one and applies only what the user confirms. Previous values are saved first, and every settings change can be undone from the History page. Deleted cache files cannot be restored, and the app says so.
 - On request it sets two NVIDIA driver options for a single game, and picks the powerful GPU on PCs with two; both can be undone. It never overclocks.
-- While you play, it quiets background programs and restores them afterwards. It reads game settings and explains what to change; it only writes the files of the games it knows how to set, such as FiveM, Minecraft, Fortnite and Rocket League, with the game closed, when you press the button or if you chose "Take care of everything", and that can be undone. It never changes the resolution. It never enters game processes and never touches anti-cheats.
+- While you play, it quiets background programs and restores them afterwards. It reads game settings and explains what to change; it only writes the files of the games it knows how to set, with the game closed. With "Take care of everything" it sets FiveM, Minecraft, Fortnite and Rocket League by itself; others, such as GTA V, Counter-Strike 2, Roblox and Fall Guys, only when you press the button, and that can be undone. It never changes the resolution. It never enters game processes and never touches anti-cheats.
 - It guides you through the BIOS: it looks at the board, BIOS and processor and tells you what's worth changing on that PC, with steps and a video to follow on your phone. It never changes anything in the BIOS by itself.
 - Tells you, game by game, what still costs you FPS, and fixes it where it can. It keeps reminding you until it's done.
 - Checks controller, microphone and headphones: worn sticks, low battery, muted or quiet microphone. Your voice is not recorded.
