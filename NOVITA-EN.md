@@ -1,5 +1,12 @@
 # What's new in OkCapo
 
+## 6.1
+
+Easier to read, and you can show your FPS.
+
+- **Larger text.** In Customize you choose between normal, large and extra large. Every page changes, and the menu on the left grows with it, unless you already picked its size.
+- **Your results card.** On the Play page, under the last match, you find a picture with your FPS with and without preparing the PC, to save or send to friends. Until it is ready it tells you how many matches are missing.
+
 ## 6.0
 
 Keys are here. And OkCapo speaks English too, walks you through the BIOS and makes the same improvements on every PC.

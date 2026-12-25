@@ -1,5 +1,12 @@
 # Novità di OkCapo
 
+## 6.1
+
+Si legge meglio, e i tuoi FPS li puoi far vedere.
+
+- **Scritte più grandi.** In Personalizza scegli tra normali, grandi e molto grandi. Cambiano tutte le pagine, e il menu a sinistra cresce insieme, se non l'hai già deciso tu.
+- **Il tuo cartellino.** Nella pagina Gioca, sotto l'ultima partita, trovi l'immagine con i tuoi FPS con e senza preparare il PC, da salvare o mandare agli amici. Finché non è pronta ti dice quante partite mancano.
+
 ## 6.0
 
 Arriva la chiave. E OkCapo parla anche inglese, ti accompagna nel BIOS e fa su ogni PC le stesse migliorie.
