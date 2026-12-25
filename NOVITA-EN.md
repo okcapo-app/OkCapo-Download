@@ -1,0 +1,199 @@
+# What's new in OkCapo
+
+## 6.0
+
+Keys are here. And OkCapo speaks English too, walks you through the BIOS and makes the same improvements on every PC.
+
+- **The key.** The PC check, the score, the explanations, the network test and the BIOS advice are free. Fixing the PC, getting games ready and measuring FPS needs a key, which works on one PC. It goes on the "Your key" page.
+- **New menu.** Every page is on the left, in three groups: For gaming, PC care, If you need it. Next to them you see your PC's numbers, like the score and the programs that start by themselves. Type what you want at the top and go straight there.
+- **You can still get more FPS.** In "Your PC" you see, game by game, what still costs you FPS, with a button to let OkCapo fix it. It also reminds you with a notice now and then, until it's sorted. If you choose nice graphics, it stops.
+- **Maximum boost.** While you play the processor stays ready, and USB, graphics card and Wi-Fi don't go to sleep: it helps against stutter and delay. When you quit, your previous plan comes back. It stays off on laptops and on processors it would hurt.
+- **Your own menu.** Move, enlarge or hide the menu items and the tiles in "Your PC". The menu reacts to the mouse in three ways: glass drop, lens or tech. Choose from the pencil at the top.
+- **Processes, live.** In "Your PC" you see how many there are, whose they are and what they use. You can close the ones from programs right there; not the ones games and security need.
+- **It tells you when to restart.** Almost everything works right away. If a change only starts after a restart, you read it at the bottom, with a button to do it when you like.
+- **Network card always awake.** For those on a cable: the card no longer naps between packets. It doesn't raise speed.
+- **Controller and audio.** A new page: it recognises your controller, tests whether the sticks are worn, warns you if the battery is low or the game sees two of them. It also checks microphone and headphones: muted, too quiet, blocked by Windows. Your voice is not recorded.
+- **Keyboard and mouse.** A new page: one click fixes what can be fixed. If a key types the letter more than once, test it there and OkCapo corrects the part that depends on Windows. What you type is never read or saved.
+- **What causes the stutters.** On the Last match page turn on "Record the next match" and start the game from OkCapo: Windows asks you to confirm. When the match ends you read what made the game wait, how many times and how much time you lost, with the fix next to it when there is one. If it isn't sure, it says it doesn't know. It only reads and sends nothing. Never with Riot games, and on FiveM ask the server first.
+- **Easier.** On the Improve page explanations are short: press "More" to read the rest. At the top there is a single button, "You do it", and OkCapo does everything.
+- **Fewer processes, always.** In "While you play" you find what stays on all day and can start only when needed: programs that look for updates and widgets (where Windows allows it). If you want, it also groups the Windows services. You choose, it applies after a restart, then it counts again and tells you if it helped. Lowering the number alone gives no FPS.
+- **More changes that succeed.** If Windows refuses one, the others stay done and OkCapo tells you which one failed and why.
+- **Help.** Write what's happening or let OkCapo read a picture of the error: if it knows it, you get the steps to fix it. The picture stays on your PC. If that's not enough, it prepares a request to bring to our Discord.
+- **EA app games, like FIFA.** OkCapo now lets the EA app open them. Before, it opened the game's file, and EA's anti-cheat could stop with "Security Violation".
+- **EA and Ubisoft games bought on Steam or Epic.** Their maker's program now stays open: closing it could make them start badly.
+- **More space.** Clean-up now also covers Spotify's memory, Chrome's AI model and old installers in Downloads.
+- **Memory back to factory.** If some guide turned memory compression off, OkCapo notices and turns it back on with one click. If the disk is encrypted it tells you, and reminds you to keep the recovery key.
+- **You see what needs the key first.** The buttons that need it carry a padlock, so you don't find out after pressing them.
+- **Undo always works.** History, going back and uninstalling never ask for the key.
+- **What it sends.** Only the key and a fingerprint of the PC, a number with no names in it. After that it works offline too: it checks again once a week, never while you play.
+
+- **Italian or English.** It asks as soon as you open OkCapo for the first time, before the nickname. If you already use it, it stays in Italian: to switch, go to Settings, Language. It changes right away, without reopening.
+- **Your BIOS.** A new page. It looks at the motherboard, BIOS and processor you have and says what's worth changing on that PC, what's already fine and what to leave alone. If a step is needed first, it puts it first. Inside the BIOS it doesn't change anything on its own: you decide.
+- **Laptops.** With NVIDIA cards, if the laptop gives the graphics card much less power than its maximum, it now tells you and explains where to change it.
+- **The same improvements, on its own.** With "Take care of everything" OkCapo also turns off Windows ads and animations, updates shared with other PCs, Edge in the background and Xbox recording, if you don't use it. On their own they don't add FPS: they remove annoyances. You can undo them in History.
+- **Fewer processes while you play.** Now it also closes Chrome, WhatsApp, Telegram, Signal and Teams on its own. Whatever is playing sound, in a call or downloading stays open, and so does Discord. At the end it reopens Chrome with the same pages, except incognito ones.
+- **It asks first.** If you had already said yes to 5.2, OkCapo shows you only what's new on top of that. If you say no, everything stays as before.
+- **A correction.** 5.2 said it sets the graphics in FiveM and Minecraft. It also sets them in Fortnite, Rocket League and other games it knows how to set. Now the question says so.
+
+## 5.2
+
+Just one yes, and OkCapo takes care of the rest.
+
+- **Take care of everything.** You say yes once and OkCapo checks the PC, fixes what can be undone, prepares the PC when you open a game and measures your matches. Before asking, it tells you what it will do. You can turn it off in Settings.
+- **Only one question at first launch.** Before, there were three questions, three check boxes and a list to confirm. If you'd rather choose, click "I'll choose" and you'll find everything as before.
+- **It checks again every week.** When nobody is using the PC, OkCapo runs the check again and fixes things on its own. It only tells you if it did something, if it needs a yes from you or if there's a problem.
+- **One Windows prompt, not two.** The changes that apply to the whole PC and the permission to measure matches go through together. If more show up during the week, you'll find them ready with one button.
+- **It sets the graphics itself.** You choose once between more FPS, balanced, better looking or keep mine. OkCapo applies it in FiveM and Minecraft, with the game closed, once per game. It also applies to games you install later. It doesn't touch the resolution.
+- **If you undo a change, it stays undone.** OkCapo doesn't put back what you changed yourself. It only puts back what disappeared after a new driver or a major Windows version. In History you can see what it did on its own and undo it.
+- **What it never does on its own.** It doesn't delete files, doesn't remove games and doesn't touch an open FiveM, anti-cheats or antivirus.
+
+## 5.1
+
+It tells you where to start, finds the right graphics for FiveM and notices if a new driver took away FPS.
+
+- **Start here.** After the check, if there are a lot of things to look at, at the top you'll find the three that matter most on your PC. Next to each item it says what it's for: FPS, consistency, input lag, network, security, PC health or convenience. That way something convenient doesn't pass for something that gives FPS.
+- **Find the right graphics for me (FiveM).** Over six matches OkCapo tries "More FPS" and "Balanced" in random order, changing the graphics with the game closed. At the end it keeps "More FPS" only if it's really worth it on your PC, otherwise "Balanced", which looks better. If the matches are too different to tell, it puts back the graphics you had. You can stop it whenever you like. It doesn't touch the resolution.
+- **FPS after a new driver.** When you change the graphics card driver or Windows updates, OkCapo compares the matches of the same game from before and after. If there's a real drop it tells you, with the numbers. It needs three measured matches before and three after, and counting starts from this version.
+- **One check a month.** If thirty days go by, OkCapo runs the check again on its own when nobody is using the PC and tells you the score. It only looks. You can turn it off in Settings.
+- **Tricky words.** BIOS, XMP, overlay, V-Sync: under the instructions you'll find what they mean. In Help there's the page with all of them.
+- **It only deletes files if you say yes.** Before, without FiveM and with "fix things on its own" on, it could also delete unneeded files by itself. Now it always asks everyone, because they don't come back.
+- **VPNs and ExitLag left alone.** While you played, OkCapo was also slowing down some programs your connection goes through. Now ExitLag, NoPing, GearUP and the most used VPNs stay as they are, and so do programs that record with ffmpeg.
+
+## 5.0
+
+FPS counted only during matches, and a page that tells you what changes.
+
+- **It only counts when you're playing.** Going from the menu into a match, FPS change suddenly, and it looked like a PC problem. Now the average, worst moments, chart, stutters and reasons for drops only look at the match. Under the chart you can read how many minutes were left out, and a dashed line shows where.
+- **Which games.** Rocket League, Fortnite, Fall Guys, Roblox, FiveM (inside the server) and several games made with Unreal. In the others there's no way to know from outside: OkCapo counts everything as before, and tells you so. A menu you open during a match counts as part of the match.
+- **How it does it.** These games write a text file on their own with what's happening: OkCapo reads the times in it and whether the map is a menu. It doesn't get inside the game, and it doesn't keep or send the names and addresses written there.
+- **Honest comparisons.** Matches measured before included the menus too: for these games the "with and without the PC prepared" comparison starts again from zero.
+- **The What's new page.** In the menu on the left you'll find the version you have and, for each update, everything that was added or fixed. After an update it opens on its own, once. If several versions have come out, you'll find them all open.
+- **"Copy for a friend".** At the bottom of What's new, a button copies the text with the link to download OkCapo: paste it into a chat. Nothing from your PC.
+- **"Check now".** In What's new and in Settings you can check right away if a new version is out, without waiting for the next day's check. The number of the one you have is also under your name, in the menu.
+
+## 4.9
+
+From now on OkCapo keeps itself up to date, and asking for help is easier.
+
+- **It updates on its own.** If you say yes, when a new version comes out OkCapo downloads it, checks its signature and puts it in place of the old one: only with the window closed, never while you play and when nobody is using the PC. If the new version doesn't start, the previous one comes back. The first time you open it, it tells you. If you say no, the usual "Update" button is still there.
+- **One-click report.** The "Report" button now copies it and puts it on the desktop: open the chat and press Ctrl+V. It also says whether the PC is a desktop or a laptop, whether you use a cable or Wi-Fi, how your last matches went and OkCapo's errors. No names, folders or addresses, and you're always the one who sends it.
+- **Fixed:** after a one-click update, the next one could stop with "I'm still finishing the previous update" until you restarted the PC. If it happens to you while moving to this one, restart the PC and try again.
+
+## 4.8
+
+The biggest one so far: it measures on its own what helps you, cuts down processes with one click and has the right tips for each game.
+
+- **Cut down processes.** A single button, in "While you play" and on the Play page: it closes the programs you don't need and reopens them at the end. It tells you how many processes it really closed, how much memory it freed, who stayed open and why. It asks you only once, then from the next match it does it on its own. It doesn't touch FiveM, calls, music that's playing or the antivirus. You reopen game stores and WhatsApp yourself.
+- **It closes without making you lose anything.** First it looks at who is playing sound, who is in a call, who is downloading and who is asking you something: those stay open and it tells you why. Chrome is closed with its own Exit command and after the match it comes back with the same pages, except incognito ones.
+- **Wi-Fi gets checked on its own.** OkCapo can tell if the antennas are missing, if the card freezes often, if you're stuck on the slow network or if the neighbors use your same channel, and tells you which one to set in the router. It doesn't show or send network names.
+- **Mouse, keyboard and screens in the check.** OkCapo recognizes the models, tells you if the mouse talks to the PC often enough, if something is on Bluetooth when it shouldn't be and who handles their updates. On its own it keeps USB ports awake when plugged in, makes the keyboard more responsive and removes the window that opens when you press Shift five times. For screens it tells you which settings to look at in their menu.
+- **After the check it fixes things on its own.** The first time you see the list and choose. If you want, from then on OkCapo right away does what it would suggest with a check mark. What you undo, it doesn't put back, and the graphics level you chose for FiveM stays yours. Everything can be undone in History, except deleted files: if you have FiveM it always asks you about those.
+- **Games you haven't opened in a long time.** The check finds Steam games untouched for more than three months and how much space they take. You choose which to remove, and Steam asks you to confirm. It doesn't suggest GTA V if you have FiveM, because FiveM needs it.
+- **Lighter startup with one click.** It stops all at once the programs that start with Windows and aren't needed. If you have FiveM it leaves Discord and Steam alone.
+- **Better settings for all games.** OkCapo recognizes which engine a game is made with and tells you which settings to lower first, starting from the heaviest. It only looks at file names: it doesn't open or change anything. It doesn't look at Riot games.
+- **Three choices for every game.** More FPS, Balanced or Better looking, with the names of the settings in its menu for more than 30 games. "Better looking" never lowers the graphics you already have, and "More FPS" never raises what's already lower. If OkCapo doesn't know a game it tells you, and only gives you tips that work almost everywhere.
+- **OkCapo sets up Minecraft and FiveM.** Choose the level and click Apply, even with the game open: it writes everything as soon as you close it. You see what it changed setting by setting, it tells you if something changes afterwards, and you can put everything back the way it was.
+- **Rocket League, Fortnite, Sons Of The Forest, Fall Guys, Roblox and Dead by Daylight.** OkCapo reads the settings you have now and tells you what to set: you change them from the game menu. If the NVIDIA app might put its own back, it warns you.
+- **Game pictures.** Epic covers are taken from the ones you already have on the PC. If one is missing, OkCapo can ask the official store for it (Steam, Epic, Microsoft or GOG): you choose, and you can turn it off in Settings. For Riot games it doesn't ask for anything. Right-click the cover to use a picture of your own.
+- **A game it doesn't know?** "Copy for OkCapo" prepares a line with its name and the names of its graphics settings, to send to whoever makes OkCapo. It doesn't include your name, your PC or your folders.
+- **Rocket League.** Two settings removed, fog and distortions: they're in the game file but you can't find them in the menu.
+- **Tips checked again.** FiveM, GTA V, Fortnite, Marvel Rivals, Rainbow Six Siege, Battlefield 6, ARC Raiders and others: you now start from what usually weighs the most. GTA V Enhanced has its own.
+- **FiveM.** You see how many mods you've added, and a warning if you use the Enhanced version, which is still being tested.
+- **DLSS, FSR and XeSS for your card.** If it finds them in the game files, it tells you which one suits the graphics card you have.
+- **It checks itself.** Once a month, while you play, OkCapo tries with and without slowing down the other programs, in stretches of a few seconds, and measures. If it makes your game worse twice, it doesn't do it for a month. If it can't work it out, it tells you. If the match ends first, it picks up from there next time. You don't have to press anything. "Measure FPS" needs to be on.
+- **What's holding the game back, while you play.** One line tells you if the bottleneck is the graphics card, the processor or an FPS limit. If the graphics card slows down because of an order coming from outside, usually from the power supply, it explains what to check.
+- **With and without preparing the PC, in one image.** After three matches with and three without, you'll find a sheet to save or send to your friends. If the difference is too small, it says so. It doesn't include your name or your folders.
+- **Memory.** The blame goes to the right part when a component gives errors. The test is tougher, leaves room for other programs and stops if you open a game. After XMP or EXPO, OkCapo keeps an eye on the PC for 30 days.
+- **Line.** The test also looks at what happens when someone sends files, with at most 20 MB of random data, never yours. If the delay goes up you'll find the steps for the router.
+- **Tweaks left by others.** If a program or an old guide changed certain hidden Windows values, it tells you. It puts four of them back to factory settings with one click, and you can go back. It doesn't touch what it doesn't understand.
+- **Tweaker tricks: what's true.** A new page inside More.
+- **Games with BattlEye.** This anti-cheat recommends keeping NVIDIA low latency off: I no longer set it there and, if I had set it, I suggest removing it.
+- **It stays on.** If OkCapo next to the clock closes because of an error, it starts again on its own and writes down why.
+- **Fixed, thanks to the people who tried it.** Cards like the RTX 3050 use 8 lanes from the factory: OkCapo no longer says they're running at half. If Windows has been stuck for months but says everything is fine, now you'll notice and see since when. It warns you if the NVIDIA driver is missing security fixes. With two graphics cards it says which one the temperature belongs to.
+- **The page stays put.** After "Check again" you stay where you were looking.
+
+## 4.7
+
+Steam is found even when the PC isn't in order.
+
+- **Steam games that didn't show up.** If a single piece of information about where Steam is was missing, all of Steam used to disappear. Now OkCapo asks several places, including the Windows list of programs, and one answer is enough.
+- **It says so.** If it can't find Steam, or finds it with no games, "Check again" says so clearly.
+
+## 4.6
+
+It finds all your installed games, and from now on it updates with one click.
+
+- **All your games.** Besides Steam, Epic, Riot, Roblox, Minecraft and FiveM, it now finds those from Xbox and Game Pass, EA, Ubisoft, Battle.net, GOG and Rockstar. With Steam it also looks at folders on other drives, and a game with a damaged entry no longer hides the others.
+- **Only the ones really installed.** If a store still lists a game you removed, it doesn't show up here.
+- **The list updates on its own.** Install or remove a game and the page changes within a few seconds. If one is missing there's "Check again", which also tells you what it discarded.
+- **Just click "Update".** When a new version comes out OkCapo tells you. With one click it downloads it, checks it, puts it in place of the old one and reopens. Profile, changes and matches stay. It works from the next version: this one still has to be downloaded by hand.
+- **Signed versions only.** Before installing, it checks the signature of whoever makes OkCapo and the file's fingerprint. If something doesn't match it stops, and yours stays as it is.
+- **You decide when.** It never starts on its own and never while you play. You can turn the notice off in Settings.
+- **If the new one won't open, you go back.** OkCapo keeps the previous version aside and puts it back on its own.
+
+## 4.5
+
+It does more on its own, and when it finds trouble it gives you the fix.
+
+- **"Do it all for me" is complete.** It now also prepares FiveM, the NVIDIA graphics card for your games and, on PCs with two cards, the right one. At the end you see the numbers before and after. Game graphics are still your choice.
+- **A stretched screen isn't touched.** OkCapo never changes the resolution, neither the Windows one nor the FiveM one. If FiveM in full screen is stuck at a low Hz it tells you, with the resolution you use.
+- **A fix for every problem.** After the match, where possible, there's a button next to the problem: which programs to close, removing a limit on the processor, lowering FiveM textures by just one step.
+- **Hidden brakes.** It finds and removes processor limits in the power plan. It recognizes wrong launch options added by certain guides, a powerful graphics card left turned off and drivers with faults written up by their makers.
+- **The PC log.** If after an update the memory goes back to being slow or Resizable BAR turns off, you'll notice: OkCapo checks twice and then tells you. It all stays on your PC.
+- **Who was using the line.** If the network had problems during a match, you see which programs on your PC had used the internet in that hour. In "Network & Wi-Fi" you can test how much the delay goes up when someone is downloading.
+- **Laptops.** It warns you if the charger wasn't enough, if the monitor goes through the weaker card and, when plugged in, it can raise the screen's Hz.
+
+Also fixed:
+
+- Corrected tips about V-Sync with G-SYNC, very fast mice in FiveM and Resizable BAR: if you only play FiveM with NVIDIA, I no longer send you into the BIOS for that.
+- The space check also looks at the drive where GTA V is.
+- You can turn off the "Sticky Keys" window that pops up when you press Shift many times.
+- OkCapo recognizes more programs for streaming, the microphone and your friends' voices, and doesn't slow them down.
+
+## 4.4
+
+When something goes wrong, it tells you what it was.
+
+- **Why a game closed.** If a game closes or freezes on its own, OkCapo reads what Windows wrote (and, with FiveM, the file FiveM leaves) and explains it to you: graphics card, drive, memory, a program on top of the game, the game itself. You also see the times in the last two months. Windows says where it stopped, not always why: where it isn't known, it says so.
+- **The network while you play.** If you turn it on, at the end of the match it tells you whether the trouble came from the PC, your home or the line. It starts off: to do this it sends a tiny signal every two seconds, explained in [PRIVACY.md](https://github.com/okcapo-app/OkCapo/blob/main/PRIVACY.md). It doesn't measure the game server, which may have problems of its own.
+- **If the PC turns off suddenly while you play**, when you turn it back on OkCapo checks that it didn't leave anything unfinished, tells you whether it was a shutdown or a blue screen and how hot the graphics card was running.
+- **The end-of-match report card.** A few lines: what was wrong, first, and what to do. If everything went well, it says so.
+- With Riot games it doesn't look at any of this, not even if you add them by hand.
+
+Also fixed:
+
+- "Play without preparing" now really is without: before, the PC was prepared anyway, and the "How much does OkCapo help" comparison wasn't fair. Old "without" matches no longer count.
+- If you close the window right after the match ends, OkCapo first finishes putting everything back to normal.
+- FiveM: OkCapo no longer turns off "In-game screens". FiveM keeps it on on purpose. If it had turned it off for you, it suggests turning it back on in "Game settings".
+- If you play with a stretched screen, or with your own resolution, OkCapo doesn't change it: when it raises the Hz it touches only those.
+- "Input lag" always opens from the Play page, and old AMD and Intel drivers are recognized.
+
+## 4.3
+
+The power version: components, laptops and real reasons.
+
+- **Why FPS dropped.** After a measured match, under the chart there's the likely reason for the worst moment: memory almost full, slow drive, processor slowed down, a program that was working. If there was nothing strange on the PC, it says so.
+- **Just one thing to do.** At the top of Play you see the most important thing, with its button. What's already fine takes one line.
+- **NVIDIA graphics card ready for the game.** Two NVIDIA Control Panel settings, just for that game: full speed and, in DirectX 11 games like FiveM, only one frame queued. With FiveM it's there right away, with other games after the first match with OkCapo on. It mainly gives steadier frames and less delay, not many more FPS. It starts off, you turn it on and it can be undone.
+- **PCs with two graphics cards.** If the game uses the slower integrated one, it tells you and fixes it with a button.
+- **Laptops.** It warns you if you're playing on battery or with power saving on, and tells you where to find your brand's Performance mode.
+- **New checks:** the real processor speed, measured with real work, and Resizable BAR, recommended only where the manufacturers support it.
+- **If the graphics card is the bottleneck** it takes you to the official automatic tuning from NVIDIA or AMD. OkCapo doesn't force anything on its own.
+- **What I touch and what I don't.** A clear page before the first check. You can read it again in Settings.
+- It still has to be tested on real laptops, PCs with two cards and AMD or Intel cards: if something doesn't add up, write it on the Issues page.
+
+## 4.2
+
+It tells you when a new version comes out.
+
+- **It tells you when a new version comes out.** Once a day it looks at this page and, if needed, tells you with a button to download it. It doesn't send anything from your PC and you can turn it off in Settings.
+- **Updating is easier.** Open the new version and it asks you itself whether to take the old one's place. Profile, changes and matches stay.
+- **AMD and Intel graphics cards.** Now, when you measure a match, it also says with these cards if video memory is full or if the card slows down because of heat. For heat, the driver needs to report it to Windows. It still has to be tested on real AMD and Intel cards: if something doesn't add up, write it on the Issues page.
+- **Lighter while you play** on PCs without NVIDIA: reading the graphics card cost about a quarter of a second of work each time, now less than a thousandth.
+
+## 4.1
+
+First version to download from here.
+
+- New icon and logo.
+- If a match is too short to measure FPS (under two minutes), the Play page says so.
