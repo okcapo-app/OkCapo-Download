@@ -6,67 +6,115 @@
 <title>OkCapo: il BIOS, passo per passo</title>
 <meta name="description" content="Video brevi per entrare nel BIOS e cambiare solo quello che serve. Short videos to enter the BIOS and change only what you need.">
 <style>
-@font-face{font-family:Barlow;font-weight:400;src:url(caratteri/Barlow-Regular.ttf)}
-@font-face{font-family:Barlow;font-weight:500;src:url(caratteri/Barlow-Medium.ttf)}
-@font-face{font-family:Barlow;font-weight:600;src:url(caratteri/Barlow-SemiBold.ttf)}
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(caratteri/Barlow-Regular.ttf)}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(caratteri/Barlow-Medium.ttf)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(caratteri/Barlow-SemiBold.ttf)}
 *{box-sizing:border-box}
 body{margin:0;background:#101214;color:#F4EFE6;font:400 18px/1.45 Barlow,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:560px;margin:0 auto;padding:16px 16px 64px}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
-header a{color:#F4EFE6;text-decoration:none;font-weight:600;font-size:20px}
+header a{color:#F4EFE6;text-decoration:none;font-weight:600;font-size:20px;padding:8px 0}
 h1{font-weight:600;font-size:34px;line-height:1.1;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
-h2{font-weight:600;font-size:22px;margin:36px 0 4px}
+h2{font-weight:600;font-size:22px;line-height:1.2;margin:32px 0 6px}
 p{margin:0 0 14px;color:#AEB2B8;max-width:60ch}
-button,.scarica{font:600 18px/1 Barlow,system-ui,sans-serif;border:0;border-radius:6px;min-height:48px;padding:0 18px;cursor:pointer}
-.lingua{background:#23272E;color:#F4EFE6;min-height:44px}
-video{display:block;width:100%;aspect-ratio:9/16;max-height:82vh;background:#000;border-radius:8px;margin:16px 0 12px}
-.scarica{display:flex;align-items:center;justify-content:center;background:#F2A33C;color:#231003;text-decoration:none}
+.lingua,.tasto{font:600 18px/1.2 Barlow,system-ui,sans-serif;border:0;border-radius:6px;min-height:48px;padding:0 18px;cursor:pointer;background:#23272E;color:#F4EFE6}
+.tasto{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
 [hidden]{display:none!important}
-.passi{margin:20px 0 0;padding:0 0 0 1.4em}
-.passi li{margin:0 0 16px;padding-left:6px;max-width:60ch}
+.marche{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 14px}
+.marche a{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 12px;background:#23272E;border-radius:6px;color:#F4EFE6;font-weight:600;font-size:20px;text-decoration:none}
+.marche a[aria-current]{background:#F2A33C;color:#231003}
+.aiuto{font-size:16px}
+video{display:block;width:100%;aspect-ratio:9/16;max-height:82vh;background:#000;border-radius:8px;margin:18px 0 12px}
+.errore{color:#F4EFE6}
+.passi,.prima{margin:10px 0 0;padding:0 0 0 1.4em}
+.passi li,.prima li{margin:0 0 14px;padding-left:6px;max-width:60ch}
 .passi li::marker{color:#F2A33C;font-weight:600}
+.prima li::marker{color:#AEB2B8}
 .scelte{list-style:none;padding:0;margin:8px 0 0}
 .scelte li+li{border-top:1px solid #343A43}
 .scelte a{display:block;padding:14px 0;color:#F4EFE6;text-decoration:none}
 .scelte b{display:block;font-weight:600;font-size:20px}
 .scelte span{color:#AEB2B8;font-size:16px}
 .scelte a[aria-current] b{color:#F2A33C}
-.marche{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.marche a{display:flex;align-items:center;min-height:52px;padding:0 16px;background:#1A1D22;border-radius:6px;color:#F4EFE6;font-weight:600;text-decoration:none}
 .nota{border-top:1px solid #343A43;margin-top:36px;padding-top:16px;font-size:16px}
 :focus-visible{outline:3px solid #F2A33C;outline-offset:3px}
+@media (min-width:480px){.marche{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:900px){
+main{max-width:980px}
+.corpo:not(.senza){display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:0 48px;align-items:start}
+.film{position:sticky;top:16px}
+.film video{max-height:calc(100vh - 110px)}
+.testo h2:first-child{margin-top:18px}
+}
 </style>
 </head>
 <body>
 <main>
 <header><a href="https://github.com/okcapo-app/OkCapo-Download">OkCapo</a><button class="lingua" id="lingua" type="button"></button></header>
 <h1 id="titolo"></h1><p id="sotto"></p>
-<video id="video" controls playsinline preload="metadata"></video>
-<a class="scarica" id="scarica" download></a>
-<ol class="passi" id="passi"></ol>
-<section id="foto"><h2 id="fotoTitolo"></h2><p id="fotoSotto"></p><div class="marche" id="marche"></div></section>
+<section id="scheda"><h2 id="schedaTitolo"></h2><nav class="marche" id="marche" aria-labelledby="schedaTitolo"></nav><p class="aiuto" id="schedaAiuto"></p></section>
+<div class="corpo" id="corpo">
+<div class="film" id="film"><video id="video" controls playsinline preload="metadata"></video><p class="errore" id="errore" role="status" hidden></p><a class="tasto" id="scarica" download></a></div>
+<div class="testo">
+<section id="primaSez"><h2 id="primaTitolo"></h2><ul class="prima" id="prima"></ul></section>
+<section id="passiSez"><h2 id="passiTitolo"></h2><ol class="passi" id="passi"></ol></section>
+<section id="foto"><h2 id="fotoTitolo"></h2><p id="fotoSotto"></p><a class="tasto" id="fotoLink"></a></section>
+</div>
+</div>
 <h2 id="altriTitolo"></h2><ul class="scelte" id="scelte"></ul>
 <p class="nota" id="nota"></p>
 </main>
 <script>
-const V={fps:{it:['Vuoi più FPS?','Memoria alla sua velocità e Resizable BAR.'],en:['Want more FPS?','Memory at full speed and Resizable BAR.'],foto:1,video:['it']},
-velocita:{it:['Vuoi un PC più veloce?','Memoria alla sua velocità e accensione più corta.'],en:['Want a faster PC?','Memory at full speed and a shorter startup.'],foto:1},
-secure:{it:['Un gioco chiede Secure Boot?','Come si accende, e quando non va toccato.'],en:['A game asks for Secure Boot?','How to turn it on, and when to leave it alone.'],foto:1},
-ventole:{it:['Vuoi meno rumore?','Ventole che girano forte solo quando serve.'],en:['Want less noise?','Fans that spin fast only when needed.'],foto:1},
-indietro:{it:['Qualcosa non va?','Come tornare com’era, anche con lo schermo nero.'],en:['Something’s wrong?','How to go back, even with a black screen.'],passi:{it:['Riapri il BIOS, guarda la foto che hai fatto prima e rimetti com’era solo quella voce. La memoria va su Auto o Disabled. Poi F10 per salvare.','Se non basta, carica i valori di fabbrica: il tasto cambia con la marca ed è scritto in basso nel BIOS. Poi F10.','I valori di fabbrica spengono anche il profilo della memoria. Se Windows non parte, guarda se prima c’era RAID o VMD e rimettilo.','Schermo nero? Aspetta cinque minuti: la scheda può starsi sistemando da sola. Poi spegni e riaccendi.','Ancora niente: a PC spento e spina staccata si fa il Clear CMOS, come dice il manuale della tua scheda. Se non te la senti, fatti aiutare.'],en:['Open the BIOS again, look at the picture you took before and put back only that setting. Memory goes to Auto or Disabled. Then press F10 to save.','If that’s not enough, load the factory defaults: the key depends on the brand and is shown at the bottom of the BIOS. Then press F10.','Factory defaults also turn the memory profile off. If Windows doesn’t start, check whether RAID or VMD was on before and put it back.','Black screen? Wait five minutes: the board may be sorting itself out. Then turn it off and on again.','Still nothing: with the PC off and unplugged, do a Clear CMOS as your board’s manual says. If you’re not comfortable with it, get someone to help.']}},
-portatile:{it:['Hai un portatile?','Le cose che contano davvero.'],en:['Got a laptop?','The things that really matter.'],passi:{it:['Gioca con il caricatore originale attaccato e alza un po’ il retro: l’aria passa da sotto.','Apri il programma della marca (Armoury Crate, Dragon Center, Lenovo Vantage, OMEN, NitroSense) e scegli Prestazioni.','Lì dentro cerca Ultimate, MUX o GPU dedicata: lo schermo si collega dritto alla scheda video. Chiede un riavvio e consuma più batteria. Su alcuni portatili sta nel BIOS.','Nel BIOS guarda solo se c’è la voce della scheda video. Se manca esci senza salvare: memoria e processore sui portatili di solito sono bloccati, ed è normale.'],en:['Play with the original charger plugged in and raise the back a little: air comes in from below.','Open the brand’s program (Armoury Crate, Dragon Center, Lenovo Vantage, OMEN, NitroSense) and choose Performance.','In there look for Ultimate, MUX or dedicated GPU: the screen connects straight to the graphics card. It asks for a restart and uses more battery. On some laptops it’s in the BIOS.','In the BIOS only check whether there’s a graphics card setting. If not, leave without saving: memory and processor are usually locked on laptops, and that’s normal.']}}};
-const T={it:{lingua:'English',scarica:'Scarica il video',foto:'I passi in una foto',fotoS:'Tocca la marca della tua scheda. Tieni premuto sulla foto per salvarla.',altri:'Cosa vuoi fare?',nota:'I menu possono cambiare un po’ da una scheda all’altra. Se una voce non c’è, non provare voci a caso: lasciala stare. Prima di toccare il BIOS trova la chiave di BitLocker su aka.ms/myrecoverykey. Le schermate sono ridisegnate; i marchi sono dei loro proprietari.'},
-en:{lingua:'Italiano',scarica:'Download the video',foto:'The steps in one picture',fotoS:'Tap your board’s brand. Press and hold the picture to save it.',altri:'What do you want to do?',nota:'Menus can differ a little from board to board. If a setting isn’t there, don’t try random ones: leave it. Before touching the BIOS, find your BitLocker key at aka.ms/myrecoverykey. Screens are redrawn; trademarks belong to their owners.'}};
-const M={asus:'ASUS',msi:'MSI',gigabyte:'Gigabyte',asrock:'ASRock'},$=i=>document.getElementById(i);
-function mostra(){
-  let [v,l]=location.hash.slice(1).split('-');if(!Object.prototype.hasOwnProperty.call(V,v))v='fps';if(l!=='it'&&l!=='en')l=(navigator.language||'').startsWith('it')?'it':'en';const t=T[l];
-  document.documentElement.lang=l;document.title='OkCapo: '+V[v][l][0];$('titolo').textContent=V[v][l][0];$('sotto').textContent=V[v][l][1];$('lingua').textContent=t.lingua;$('lingua').onclick=()=>{location.hash=v+'-'+(l==='it'?'en':'it')};
-  const c=(V[v].video||[]).includes(l);$('video').hidden=$('scarica').hidden=!c;if(!c){$('video').pause();$('video').removeAttribute('src')}
-  const f='video/'+v+'-'+l+'.mp4';if(c&&$('video').getAttribute('src')!==f){$('video').poster='copertine/'+v+'-'+l+'.jpg';$('video').src=f}$('scarica').href=f;$('scarica').download='okcapo-bios-'+v+'-'+l+'.mp4';$('scarica').textContent=t.scarica;
-  const p=V[v].passi;$('passi').hidden=!p;$('passi').replaceChildren(...(p?p[l]:[]).map(x=>{const i=document.createElement('li');i.textContent=x;return i}));$('foto').hidden=!V[v].foto;$('fotoTitolo').textContent=t.foto;$('fotoSotto').textContent=t.fotoS;$('marche').replaceChildren(...Object.keys(M).map(m=>{const a=document.createElement('a');a.href='immagini/'+v+'-'+m+'-'+l+'.png';a.textContent=M[m];return a}));
-  $('altriTitolo').textContent=t.altri;$('scelte').replaceChildren(...Object.keys(V).map(k=>{const i=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');a.href='#'+k+'-'+l;b.textContent=V[k][l][0];s.textContent=V[k][l][1];if(k===v)a.setAttribute('aria-current','true');a.append(b,s);i.append(a);return i}));$('nota').textContent=t.nota;
+// Indirizzi: #argomento-marca-lingua (fps-asus-it). Valgono ancora quelli corti dei quadratini (fps-it): lì si sceglie la marca.
+const M={asus:'ASUS',msi:'MSI',gigabyte:'Gigabyte',asrock:'ASRock'};
+const LAVORI={it:'Salva i lavori aperti e tieni pronta la chiave di BitLocker: Windows potrebbe chiederla. La trovi su aka.ms/myrecoverykey.',en:'Save your open work and keep your BitLocker key ready: Windows might ask for it. Find it at aka.ms/myrecoverykey.'};
+const FOTO={it:'Prima di cambiare una voce, fai una foto alla schermata: serve per tornare indietro.',en:'Before you change a setting, take a photo of the screen: you need it to go back.'};
+const NERO={it:'Se dopo lo schermo resta nero, aspetta fino a dieci minuti. Se non torna, apri «Qualcosa non va?» qui sotto.',en:'If the screen stays black afterwards, wait up to ten minutes. If it doesn’t come back, open “Something’s wrong?” below.'};
+const V={
+fps:{it:['Vuoi più FPS?','Memoria alla sua velocità e Resizable BAR.'],en:['Want more FPS?','Memory at full speed and Resizable BAR.'],foto:1,
+  prima:{it:[LAVORI.it,'Nel menu Start cerca «Informazioni di sistema». Se Modalità BIOS non dice UEFI, fai solo la memoria e salta Resizable BAR.',FOTO.it,NERO.it],en:[LAVORI.en,'In the Start menu search for “System Information”. If BIOS Mode doesn’t say UEFI, only do the memory and skip Resizable BAR.',FOTO.en,NERO.en]}},
+velocita:{it:['Vuoi un PC più veloce?','Memoria alla sua velocità e accensione più corta.'],en:['Want a faster PC?','Memory at full speed and a shorter startup.'],foto:1,
+  solo:{asrock:{it:'Memoria alla sua velocità. Fast Boot si lascia com’è.',en:'Memory at full speed. Fast Boot stays as it is.'}},
+  prima:{it:[LAVORI.it,FOTO.it,NERO.it],en:[LAVORI.en,FOTO.en,NERO.en]}},
+secure:{it:['Un gioco chiede Secure Boot?','Come si accende, e quando non va toccato.'],en:['A game asks for Secure Boot?','How to turn it on, and when to leave it alone.'],foto:1,
+  prima:{it:['Nel menu Start cerca «Informazioni di sistema» e leggi Modalità BIOS. Se dice UEFI, vai avanti. Se dice Legacy, fermati: Windows potrebbe non partire più.',LAVORI.it,FOTO.it,'Secure Boot non dà FPS in più: serve solo a far partire il gioco che lo chiede.'],en:['In the Start menu search for “System Information” and read BIOS Mode. If it says UEFI, go ahead. If it says Legacy, stop: Windows might not start anymore.',LAVORI.en,FOTO.en,'Secure Boot doesn’t add FPS: it only lets the game that asks for it start.']}},
+ventole:{it:['Vuoi meno rumore?','Ventole che girano forte solo quando serve.'],en:['Want less noise?','Fans that spin fast only when needed.'],foto:1,
+  prima:{it:[LAVORI.it,FOTO.it,'Hai il raffreddamento a liquido? Non toccare la voce con scritto Pump.','Non spegnere mai la ventola del processore.'],en:[LAVORI.en,FOTO.en,'Liquid cooling? Don’t touch the setting that says Pump.','Never turn off the processor fan.']}},
+indietro:{it:['Qualcosa non va?','Come tornare com’era, anche con lo schermo nero.'],en:['Something’s wrong?','How to go back, even with a black screen.'],passi:(l,m)=>{
+  const una={asus:{it:'Se è la memoria: Ai Tweaker, poi Ai Overclock Tuner su Auto.',en:'If it’s the memory: Ai Tweaker, then Ai Overclock Tuner on Auto.'},msi:{it:'Se è la memoria: OC, poi XMP su Disabled.',en:'If it’s the memory: OC, then XMP on Disabled.'},gigabyte:{it:'Se è la memoria: Tweaker, poi Extreme Memory Profile su Disabled.',en:'If it’s the memory: Tweaker, then Extreme Memory Profile on Disabled.'},asrock:{it:'Se è la memoria: OC Tweaker, DRAM Configuration, poi Load XMP Setting su Auto.',en:'If it’s the memory: OC Tweaker, DRAM Configuration, then Load XMP Setting on Auto.'}}[m][l];
+  const tutto={asus:{it:'premi F5 e conferma con OK.',en:'press F5 and confirm with OK.'},msi:{it:'premi F6 e conferma.',en:'press F6 and confirm.'},gigabyte:{it:'apri Save & Exit, poi Load Optimized Defaults, e conferma con Yes.',en:'open Save & Exit, then Load Optimized Defaults, and confirm with Yes.'},asrock:{it:'premi F9 e conferma.',en:'press F9 and confirm.'}}[m][l];
+  return l==='it'?['Riapri il BIOS, guarda la foto che hai fatto prima e rimetti com’era solo quella voce. '+una+' Poi F10 per salvare.','Non basta? Rimetti i valori di fabbrica: '+tutto+' Poi F10.','Attento: i valori di fabbrica spengono anche il profilo della memoria. Se prima avevi RAID o VMD accesi rimettili, o Windows non parte.','Schermo nero? Aspetta dieci minuti, poi spegni e riaccendi.','Ancora niente? Spegni il PC, stacca la spina e fai il Clear CMOS, come dice il manuale della tua scheda. Se non te la senti, fatti aiutare.']
+  :['Open the BIOS again, look at the photo you took before and put back only that setting. '+una+' Then press F10 to save.','Not enough? Go back to the factory settings: '+tutto+' Then press F10.','Careful: factory settings also turn the memory profile off. If you had RAID or VMD turned on, turn them on again, or Windows won’t start.','Black screen? Wait ten minutes, then turn it off and on again.','Still nothing? Turn the PC off, unplug it and do the Clear CMOS, as your board’s manual says. If you’re not comfortable with it, get someone to help.']}},
+portatile:{it:['Hai un portatile?','Le cose che contano davvero.'],en:['Got a laptop?','The things that really matter.'],senzaMarca:1,passi:l=>l==='it'?['Gioca con il caricatore originale attaccato e alza un po’ il retro: l’aria passa da sotto.','Apri il programma della marca (Armoury Crate, MSI Center, Lenovo Vantage, OMEN Gaming Hub, NitroSense) e scegli la modalità più forte.','Lì dentro cerca Ultimate, MUX o GPU dedicata: lo schermo si collega dritto alla scheda video. Chiede un riavvio e consuma più batteria. Se non c’è, il tuo modello potrebbe non averla.','Nel BIOS guarda solo se c’è la voce della scheda video. Se manca esci senza salvare: memoria e processore sui portatili di solito sono bloccati, ed è normale.']:['Play with the original charger plugged in and raise the back a little: air comes in from below.','Open the brand’s program (Armoury Crate, MSI Center, Lenovo Vantage, OMEN Gaming Hub, NitroSense) and choose the strongest mode.','In there look for Ultimate, MUX or dedicated GPU: the screen connects straight to the graphics card. It asks for a restart and uses more battery. If it’s not there, your model may not have it.','In the BIOS only check whether there’s a graphics card setting. If not, leave without saving: memory and processor are usually locked on laptops, and that’s normal.']}};
+const T={it:{lingua:'English',scheda:'Che scheda madre hai?',aiuto:'Non lo sai? Nel menu Start cerca «Informazioni di sistema» e leggi «Produttore scheda di base». Se la marca non è fra queste, non seguire i video: i menu sono diversi.',scarica:'Scarica il video',errore:'Il video non si apre. Controlla la connessione e ricarica la pagina.',prima:'Prima di cominciare',passi:'I passi',foto:'I passi in una foto',fotoS:'Tieni premuto sulla foto per salvarla sul telefono.',fotoL:'Apri la foto per ',altri:'Cosa vuoi fare?',nota:'I nomi delle voci vengono dai manuali e dalle pagine delle marche: non le abbiamo provate su ogni scheda, e possono cambiare un po’. Se una voce non c’è, lasciala stare e non provare voci a caso. Le schermate sono ridisegnate; i marchi sono dei loro proprietari.'},
+en:{lingua:'Italiano',scheda:'Which motherboard do you have?',aiuto:'Not sure? In the Start menu search for “System Information” and read “BaseBoard Manufacturer”. If the brand isn’t one of these, don’t follow the videos: the menus are different.',scarica:'Download the video',errore:'The video won’t open. Check your connection and reload the page.',prima:'Before you start',passi:'The steps',foto:'The steps in one picture',fotoS:'Press and hold the picture to save it on your phone.',fotoL:'Open the picture for ',altri:'What do you want to do?',nota:'Setting names come from the brands’ manuals and pages: we haven’t tried them on every board, and they can differ a little. If a setting isn’t there, leave it and don’t try random ones. Screens are redrawn; trademarks belong to their owners.'}};
+const $=i=>document.getElementById(i),ha=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+// La marca scelta resta solo su questo telefono, per non chiederla a ogni video.
+const ricorda=m=>{try{localStorage.setItem('marca',m)}catch(e){}},ricordata=()=>{try{const m=localStorage.getItem('marca');return ha(M,m||'')?m:''}catch(e){return ''}};
+function leggi(){
+  const p=location.hash.slice(1).toLowerCase().split('-'),v=ha(V,p[0])?p[0]:'fps',l=p.includes('it')?'it':p.includes('en')?'en':(navigator.language||'').startsWith('it')?'it':'en';
+  let m=p.find(x=>ha(M,x))||'';if(m)ricorda(m);else m=ricordata();return {v,l,m:V[v].senzaMarca?'':m};
 }
-addEventListener('hashchange',()=>{mostra();scrollTo(0,0)});mostra();
+const via=(v,m,l)=>'#'+[v,m,l].filter(Boolean).join('-');
+const voci=(tag,testi)=>testi.map(x=>{const i=document.createElement(tag);i.textContent=x;return i});
+let prima={};
+function mostra(){
+  const {v,l,m}=leggi(),t=T[l],a=V[v],pronto=!!(m||a.senzaMarca),nome=v+(m?'-'+m:'')+'-'+l,vid=$('video');
+  document.documentElement.lang=l;document.title='OkCapo: '+a[l][0]+(m?' '+M[m]:'');$('titolo').textContent=a[l][0];$('sotto').textContent=a.solo&&a.solo[m]?a.solo[m][l]:a[l][1];
+  $('lingua').textContent=t.lingua;$('lingua').lang=l==='it'?'en':'it';$('lingua').onclick=()=>{location.hash=via(v,m,l==='it'?'en':'it')};
+  $('scheda').hidden=!!a.senzaMarca;$('schedaTitolo').textContent=t.scheda;$('schedaAiuto').textContent=t.aiuto;$('schedaAiuto').hidden=!!m;
+  $('marche').replaceChildren(...Object.keys(M).map(k=>{const x=document.createElement('a');x.href=via(v,k,l);x.textContent=M[k];if(k===m)x.setAttribute('aria-current','true');return x}));
+  $('corpo').hidden=!pronto;$('errore').hidden=true;$('errore').textContent=t.errore;
+  const f='video/'+nome+'.mp4';if(!pronto){vid.pause();vid.removeAttribute('src');vid.load()}else if(vid.getAttribute('src')!==f){vid.poster='copertine/'+nome+'.jpg';vid.src=f}
+  vid.setAttribute('aria-label',a[l][0]+(m?' '+M[m]:''));$('scarica').href=f;$('scarica').download='okcapo-bios-'+nome+'.mp4';$('scarica').textContent=t.scarica;
+  $('primaSez').hidden=!a.prima;$('primaTitolo').textContent=t.prima;$('prima').replaceChildren(...voci('li',a.prima?a.prima[l]:[]));
+  $('passiSez').hidden=!a.passi;$('passiTitolo').textContent=t.passi;$('passi').replaceChildren(...voci('li',a.passi&&pronto?a.passi(l,m):[]));
+  $('foto').hidden=!a.foto;$('fotoTitolo').textContent=t.foto;$('fotoSotto').textContent=t.fotoS;if(a.foto&&m){$('fotoLink').href='immagini/'+nome+'.png';$('fotoLink').textContent=t.fotoL+M[m]}
+  $('altriTitolo').textContent=t.altri;$('scelte').replaceChildren(...Object.keys(V).map(k=>{const i=document.createElement('li'),x=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');x.href=via(k,V[k].senzaMarca?'':m,l);b.textContent=V[k][l][0];s.textContent=V[k].solo&&V[k].solo[m]?V[k].solo[m][l]:V[k][l][1];if(k===v)x.setAttribute('aria-current','true');x.append(b,s);i.append(x);return i}));$('nota').textContent=t.nota;
+  const su=prima.v&&prima.v!==v;prima={v,l,m};return su;
+}
+$('video').addEventListener('error',()=>{if($('video').getAttribute('src'))$('errore').hidden=false});
+addEventListener('hashchange',()=>{if(mostra())scrollTo(0,0)});mostra();
 </script>
 </body>
 </html>
