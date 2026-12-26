@@ -1,5 +1,33 @@
 # Novità di OkCapo
 
+## 6.2
+
+OkCapo segue la salute del PC giorno per giorno, e ti avvisa prima che un problema diventi un guaio.
+
+- **Salute del PC.** Una pagina nuova nel menu: spazio sul disco, consumo e temperatura dei dischi, batteria dei portatili e calore della scheda video in partita, con un grafico per ognuno.
+- **Avvisi in anticipo.** Ti dico se il disco si sta riempiendo e tra quanti giorni, se la scheda video scalda più di prima, se un disco si consuma in fretta o se la batteria cala. Per i primi confronti serve almeno una settimana di diario.
+- **Cosa comprare.** Una pagina che guarda i pezzi del tuo PC e le partite misurate: ti dice prima le cose gratis, poi la spesa che si sente di più, e quelle in cui butteresti i soldi. Niente prezzi e niente negozi.
+- **Una copia di riserva ogni giorno.** I valori di prima e le tue scelte hanno una copia per gli ultimi 14 giorni: se un file si rovina, OkCapo riparte da quella buona e puoi ancora annullare tutto.
+- **Tutto resta qui.** Il diario è un file sul tuo PC e non viene mandato a nessuno.
+- **Più di 150 correzioni.** Abbiamo riletto tutta l'app pezzo per pezzo, con prove nuove per ogni errore trovato. Qui sotto quelle che noti di più.
+- **Quando chiudi il gioco il PC torna sempre normale,** anche se un suo pezzo resta aperto di nascosto. E se il gioco non parte, OkCapo non aspetta per sempre.
+- **Lascia in pace chi serve.** Riconosce meglio Rockstar, antitrucchi, antivirus, TeamSpeak, Mumble e i programmi di mouse, tastiera e controller. Discord, Telegram, WhatsApp e Signal non si chiudono più a forza da soli.
+- **I giochi si trovano dappertutto.** FiveM ed Epic anche su un altro disco o in un'altra cartella, e un gioco appena installato si vede subito.
+- **Grafica con più rispetto.** Per la grafica di Fortnite e Rocket League, che hanno un antitrucchi, OkCapo chiede prima di scrivere. Con "Pensa a tutto tu" vale il sì che hai già dato. Se hai detto "Lo faccio io", non tocca le voci di quel gioco.
+- **Avvisi più utili.** Se c'è un problema ti dico quale, e lo stesso avviso non torna ogni giorno. Meno allarmi inutili con portatili, schermi finti e dischi già cambiati.
+- **Voto più giusto.** Lo stesso guaio conta una volta sola, e quello che sistemi resta anche quando riapri OkCapo. Può salire un po' senza che il PC sia cambiato.
+- **Consigli sul BIOS più precisi.** Con i Ryzen 7000 e un BIOS vecchio prima si aggiorna e poi si accende EXPO. Se la memoria non parte alla sua velocità, ti propongo un gradino più basso.
+- **Partite misurate meglio.** Su FiveM menu e caricamenti restano fuori dal conto degli scatti, i blocchi lunghi si dicono a parte e driver diversi si confrontano solo con la stessa grafica.
+- **Rete più sincera.** Se si perdono segnali te lo dico, e capisco meglio se il problema è il Wi-Fi o la linea.
+- **Togliere OkCapo è più facile.** Può prima rimettere tutto com'era e ti dice se qualcosa non torna. Nella cartella dei dati c'è anche un foglio per farlo a mano.
+- **Aggiornamenti più sicuri.** Controllo che la finestra nuova si apra sul tuo PC: se non si apre, resta o torna quella che avevi.
+- **La tua chiave.** Puoi ricopiarla quando vuoi, e se cambi scheda madre la riattivi senza riscriverla, dopo che è stata liberata.
+- **Driver video su misura.** Guardo la tua scheda e ti dico la versione sicura giusta per lei. Se un driver nuovo alza la media ma peggiora i momenti peggiori, te lo dico con i numeri.
+- **Blocchi durante la partita.** Se il gioco si ferma per più di due secondi, la registrazione te lo dice. E se la preparazione si chiude di colpo, alla prossima apertura riaccendo i servizi rimasti in pausa.
+- **Aggiornamento chiesto mentre giochi.** Te lo richiedo da solo appena hai finito.
+- **Portatili, mouse e microfono.** Sui portatili i consigli sulla memoria dicono solo cose che puoi fare davvero. Se cambi mouse si rimisura, e il microfono alzato torna com'era anche da Cronologia.
+- **Corretto.** Quando provi una nuova velocità dello schermo e non rispondi, torna com'era sempre dopo 15 secondi. Prima, con il PC molto carico, poteva metterci di più.
+
 ## 6.1
 
 Si legge meglio, e i tuoi FPS li puoi far vedere.

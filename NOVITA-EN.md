@@ -1,5 +1,33 @@
 # What's new in OkCapo
 
+## 6.2
+
+OkCapo follows the health of your PC day by day, and warns you before a problem gets serious.
+
+- **PC health.** A new page in the menu: disk space, disk wear and temperature, laptop battery and graphics card heat during matches, with a chart for each one.
+- **Early warnings.** I tell you if the disk is filling up and in how many days, if the graphics card runs hotter than before, if a disk wears out fast or if the battery is dropping. The first comparisons need at least a week of diary.
+- **What to buy.** A page that looks at the parts in your PC and at your measured matches: it tells you the free things first, then the purchase you would feel the most, and the ones that would waste your money. No prices and no shops.
+- **A spare copy every day.** The previous values and your choices have a copy for the last 14 days: if a file gets damaged, OkCapo starts again from the good one and you can still undo everything.
+- **It all stays here.** The diary is a file on your PC and is not sent to anyone.
+- **More than 150 fixes.** We went through the whole app piece by piece, with new tests for every mistake we found. Here are the ones you'll notice most.
+- **When you close the game, your PC always goes back to normal,** even if a hidden piece of the game stays open. And if the game doesn't start, OkCapo no longer waits forever.
+- **It leaves alone what you need.** It recognizes Rockstar, anti-cheats, antivirus, TeamSpeak, Mumble and mouse, keyboard and controller tools better. Discord, Telegram, WhatsApp and Signal are no longer force-closed on their own.
+- **Games are found everywhere.** FiveM and Epic games on another drive or in another folder too, and a game you just installed shows up right away.
+- **More careful with graphics.** For the graphics of Fortnite and Rocket League, which have an anti-cheat, OkCapo asks before writing. With "Take care of everything", the yes you already gave counts. If you said "I'll do it myself", it leaves that game's options alone.
+- **More useful notices.** If there's a problem I tell you which one, and the same notice doesn't come back every day. Fewer needless alarms with laptops, fake screens and drives you already replaced.
+- **A fairer score.** The same problem counts only once, and what you fix stays when you reopen OkCapo. It may go up a little even if your PC hasn't changed.
+- **More precise BIOS advice.** With Ryzen 7000 and an old BIOS, you update first and only then turn on EXPO. If your memory won't start at its speed, I suggest one step lower.
+- **Better measured matches.** On FiveM, menus and loading stay out of the stutter count, long freezes are reported separately, and different drivers are compared only with the same graphics.
+- **A more honest network test.** If signals get lost I tell you, and I better understand whether the problem is the Wi-Fi or the line.
+- **Removing OkCapo is easier.** It can put everything back first, and tells you if something doesn't go back. The data folder also has a sheet for doing it by hand.
+- **Safer updates.** I check that the new window opens on your PC: if it doesn't, you keep or get back the one you had.
+- **Your key.** You can copy it whenever you like, and if you change your motherboard you reactivate it without typing it again, once it has been freed.
+- **Graphics driver advice for your card.** I look at your card and tell you the right safe version for it. If a new driver raises your average FPS but makes the worst moments worse, I tell you both, with numbers.
+- **Freezes during a match.** If the game stops for more than two seconds, the recording tells you. And if getting ready for a match is cut short, the next time you open OkCapo I turn the paused services back on.
+- **Updates asked for while you play.** I ask you again by myself as soon as you're done.
+- **Laptops, mouse and microphone.** On laptops, memory advice only suggests things you can actually do. If you change mouse it gets measured again, and a microphone turned up can be put back from History too.
+- **Fixed.** When you try a new screen speed and do not answer, it always goes back after 15 seconds. Before, with a very busy PC, it could take longer.
+
 ## 6.1
 
 Easier to read, and you can show your FPS.
