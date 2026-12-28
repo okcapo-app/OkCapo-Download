@@ -27,8 +27,9 @@ Dopo l'attivazione funziona anche senza internet. La chiave viene ricontrollata 
 
 - **Controlla:** più di sessanta controlli su componenti, Windows, salute, rete, giochi, mouse, tastiera e schermi. Mentre controlla guarda e basta, non cambia niente.
 - **Migliora:** propone le modifiche che servono a quel PC e spiega ognuna in parole semplici. Se scegli "Pensa a tutto tu" le fa da sola, e ricontrolla ogni giorno quando nessuno usa il PC. Altrimenti decidi tu quali fare. Si cambia in Impostazioni.
+- **Ripara:** riconosce dodici tipi di guai di Windows, come aggiornamenti che non si installano, audio fermo o stampante bloccata. Scegli tu quali sistemare e premi "Ripara"; prima leggi cosa fa e se si può annullare.
 - **Torna indietro:** prima di cambiare un'impostazione scrive com'era. Dalla pagina Cronologia si rimette tutto a posto, una voce alla volta o insieme.
-- **Aiuta quando giochi:** mette in silenzio i programmi in sottofondo e, se vuoi, chiude quelli che scegli tu. Quando esci li rimette normali.
+- **Aiuta quando giochi:** mette in secondo piano i lavori pesanti, come Blender o OneDrive, e, se vuoi, chiude i programmi che scegli tu. Quando esci tornano normali.
 - **Prepara la scheda video:** se vuoi, imposta il driver NVIDIA per un gioco solo e, sui PC con due schede, fa usare quella potente. Si annulla.
 - **Guarda le impostazioni dei giochi:** le legge e dice cosa cambiare e perché. Cambia i file solo dei giochi che sa impostare, a gioco chiuso, e si annulla. Con "Pensa a tutto tu" imposta da sola FiveM, Minecraft, Fortnite e Rocket League; gli altri, come GTA V, Counter-Strike 2, Roblox e Fall Guys, solo se premi il pulsante.
 - **Ti accompagna nel BIOS:** guarda scheda, BIOS e processore e dice cosa conviene cambiare su quel PC, con i passi e un video da seguire sul telefono. Non cambia mai niente nel BIOS da sola.
@@ -45,7 +46,7 @@ Dopo l'attivazione funziona anche senza internet. La chiave viene ricontrollata 
 
 - Non spegne antivirus, firewall, aggiornamenti o altre protezioni, e non consiglia di farlo.
 - Non "pulisce il registro", non "libera la RAM" e non promette miracoli. Se il PC è già a posto, lo dice.
-- Non installa altri programmi, non mostra pubblicità e non si aggiorna mai di nascosto: lo fa da sola solo se le hai detto di sì, e alla prima apertura te lo dice. Altrimenti ti avvisa e parte solo se premi "Aggiorna".
+- Non installa altri programmi (solo se premi "Ripara", rimette i pezzi di Microsoft che mancano), non mostra pubblicità e non si aggiorna mai di nascosto: lo fa da sola solo se le hai detto di sì, e alla prima apertura te lo dice. Altrimenti ti avvisa e parte solo se premi "Aggiorna".
 - Non entra nei giochi e non tocca antitrucchi, antivirus e i servizi di Windows che i server di gioco possono controllare.
 - Non cerca punti deboli da sfruttare. Sulla sicurezza legge solo lo stato che Windows stesso dichiara, per esempio se l'antivirus è acceso.
 

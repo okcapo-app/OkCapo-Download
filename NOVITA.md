@@ -1,5 +1,36 @@
 # Novità di OkCapo
 
+## 6.5
+
+FiveM misurato giusto, e un confronto onesto tra PC preparato e non preparato.
+
+- **FiveM misurato giusto.** Quando entri in un server FiveM può chiudersi e riaprirsi da solo: adesso conto la partita, non il menu di prima.
+- **Ripara: ti sistemo i guai di Windows.** Il controllo ne riconosce di dodici tipi: aggiornamenti che non si installano, audio fermo, disco con errori, stampante bloccata, un pezzo di Microsoft che manca a un gioco e altri. Scegli tu quali sistemare e premi "Ripara". Prima leggi cosa faccio, quanto ci metto e se si può annullare.
+- **Cosa frena il tuo PC.** In "Mentre giochi", sui PC fissi, puoi fare una prova da 2 a 7 minuti con il gioco aperto. Rallento per pochi secondi la scheda video e il processore, mai più del 12%, e guardo quale fa scendere gli FPS. Così sai quale dei due ti conviene cambiare, prima di spendere. Se dal conto non si capisce, te lo dico. Alla fine torna tutto com'era.
+- **Gli altri programmi non li freno più.** Prima, mentre giocavi, li mettevo in silenzio. Non ho mai potuto dimostrare che aiuta, quindi ho smesso. In secondo piano passano solo i lavori pesanti, come Blender o OneDrive.
+- **Con e senza preparare il PC: confronto più giusto.** Conto solo le partite con la stessa grafica e la stessa risoluzione. Se l'hai abbassata tu, quegli FPS in più non me li prendo io. Ti dico anche quante partite ho lasciato fuori e perché. Le partite preparate prima di questa versione non contano più, perché allora frenavo anche gli altri programmi: il conto riparte.
+- **Servizi spenti: ti dico quale e cosa premere.** Se un server FiveM non ti fa entrare perché un pezzo di Windows è spento, leggi il nome esatto, dove si trova e cosa premere, un passo alla volta. Certi li riaccendo io, se mi dici di sì.
+- **Niente più password.** OkCapo chiede solo come ti chiami. Se avevi una password entri lo stesso, subito, e non perdi niente. Il nome lo cambi in Impostazioni.
+- **A fine partita ti dico cosa ho fatto.** Nella pagella leggi quanti programmi ho chiuso e riaperto, e se è tornato tutto com'era. Solo numeri, mai i nomi.
+- **Assistenza: tre risposte in più.** Se OkCapo ti fa bannare, quanto costa e come si cambia lingua.
+- **La chiave si trova da sola.** Nella pagina "La tua chiave" puoi incollare tutto il messaggio che hai ricevuto. Se dentro ce n'è più di una non scelgo io: te lo dico.
+- **BIOS: il video della tua scheda madre.** Se hai un PC fisso ASUS, MSI, Gigabyte o ASRock, il quadratino da inquadrare col telefono apre subito il video giusto. Negli altri casi scegli tu la marca.
+- **Se riparto dalla copia di un altro giorno te lo dico.** Succede di rado: quando si rovinano sia un file sia la sua copia più fresca. In Cronologia leggi di che giorno è quella che uso e cosa può mancare.
+- **Scheda video: niente falsi allarmi.** Certi messaggi del driver NVIDIA non sono blocchi: non li conto più e non tolgono punti al voto.
+- **Internet dal telefono.** Se vedo che internet arriva dal telefono, ti dico cosa fare con il telefono e il cavetto, non con il router.
+- **Mini PC.** Nella pagina BIOS non ti propongo più i passi che su un mini PC di solito non ci sono.
+- **Processore cambiato.** Da quando lo cambi, pagella, consigli e confronti non mescolano più le partite fatte con quello di prima.
+- **Pagine più ordinate.** Righe allineate, e con le scritte molto grandi la pagina del gioco non si taglia più.
+- **Programmi riconosciuti meglio.** Non scambio più un programma per un altro quando Windows riusa lo stesso numero.
+- **Disco che sta per rompersi.** Te lo dico in Gioca anche se non hai ancora nessun gioco in elenco.
+- **Pulizia più prudente.** Dai file temporanei vecchi tolgo solo gli avanzi che riconosco, come registri e file di installazione. Foto, documenti e messaggi vocali restano dove sono, anche se li hai lasciati lì.
+- **Le tue scelte più al sicuro.** Se il file delle scelte sparisce o si svuota, riparto anche dall'ultima che hai fatto.
+- **Più Minecraft e più Roblox.** Riconosco Minecraft anche aperto con Modrinth, MultiMC o ATLauncher, o con un pacchetto di mod che gli cambia nome, e Roblox aperto con Bloxstrap. Se hai più di un Minecraft, la partita va a quello giusto.
+- **Fermo su un limite di FPS.** Se è un limite a fermare gli FPS te lo dico, anche quando sta nel pannello NVIDIA o in Minecraft. Quelle partite restano fuori dal confronto con e senza preparare il PC.
+- **Memoria letta giusta.** Con certe schede madri leggevo metà della velocità: adesso è quella vera. E se la memoria è saldata non ti consiglio più di aggiungerne.
+- **Puoi chiudere la finestra mentre preparo il PC.** Il gioco parte lo stesso e io resto vicino all'orologio.
+- **Più di 100 correzioni.** Ho fatto rileggere tutta l'app pezzo per pezzo. Quelle che noti di più: al primo avvio i pulsanti restano sempre visibili, anche su un portatile piccolo; i consigli sono più giusti per portatili, mini PC e due schermi; i controlli pesanti aspettano la fine della partita.
+
 ## 6.2
 
 OkCapo segue la salute del PC giorno per giorno, e ti avvisa prima che un problema diventi un guaio.

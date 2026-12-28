@@ -1,5 +1,36 @@
 # What's new in OkCapo
 
+## 6.5
+
+FiveM measured right, and an honest comparison between a prepared PC and an unprepared one.
+
+- **FiveM measured right.** When you join a server FiveM can close and reopen by itself: now I count the match, not the menu before it.
+- **Repair: I fix Windows problems for you.** The check recognizes twelve kinds: updates that won't install, sound that stopped, a disk with errors, a stuck printer, a Microsoft part a game is missing and more. You choose which ones to fix and press "Repair". First you read what I do, how long it takes and whether it can be undone.
+- **What's holding your PC back.** In "While you play", on desktop PCs, you can run a 2 to 7 minute test with the game open. I slow down the graphics card and the processor for a few seconds at a time, never by more than 12%, and see which one makes FPS drop. So you know which of the two is worth changing before you spend money. If the numbers aren't clear, I tell you. At the end everything goes back the way it was.
+- **I no longer slow down other programs.** Until now I kept them quiet while you played. I was never able to prove that it helps, so I stopped. Only heavy tasks, like Blender or OneDrive, move to the background.
+- **With and without preparing the PC: a fairer comparison.** I only count matches with the same graphics and the same resolution. If you lowered them yourself, I don't take credit for those extra FPS. I also tell you how many matches I left out and why. Matches prepared before this version no longer count, because back then I also slowed down other programs: the count starts over.
+- **Services turned off: I tell you which one and what to press.** If a FiveM server won't let you in because a part of Windows is off, you read its exact name, where it is and what to press, one step at a time. Some of them I can turn back on, if you say yes.
+- **No more password.** OkCapo only asks your name. If you had a password you still get in, right away, and you lose nothing. You can change your name in Settings.
+- **After a match I tell you what I did.** The report card shows how many programs I closed and reopened, and whether everything is back the way it was. Only numbers, never names.
+- **Help: three more answers.** Whether OkCapo gets you banned, how much it costs and how to change the language.
+- **Your key is found for you.** On the "Your key" page you can paste the whole message you received. If there is more than one key in it I don't choose for you: I tell you.
+- **BIOS: the video for your motherboard.** If you have an ASUS, MSI, Gigabyte or ASRock desktop PC, the code you scan with your phone opens the right video straight away. Otherwise you choose the brand.
+- **If I start again from another day's copy, I tell you.** It's rare: it happens when both a file and its freshest copy get damaged. History shows the day of the one I'm using and what may be missing.
+- **Graphics card: no false alarms.** Some NVIDIA driver messages are not freezes: I no longer count them and they don't lower the score.
+- **Internet from your phone.** When I can see that internet comes from a phone, I tell you what to do with the phone and the cable, not the router.
+- **Mini PCs.** The BIOS page no longer suggests steps that mini PCs usually don't have.
+- **Changed processor.** From when you change it, the report card, tips and comparisons no longer mix in matches played with the old one.
+- **Tidier pages.** Aligned rows, and with very large text the game page is no longer cut off.
+- **Programs recognized better.** I no longer mistake one program for another when Windows reuses the same number.
+- **A disk about to fail.** I tell you in Play even if you have no games in the list yet.
+- **Safer cleanup.** From old temporary files I only remove leftovers I recognize, like logs and installer files. Photos, documents and voice messages stay where they are, even if you left them there.
+- **Your choices are safer.** If the file with your choices disappears or gets emptied, I restart even from the last one you made.
+- **More Minecraft and more Roblox.** I recognize Minecraft when it's opened with Modrinth, MultiMC or ATLauncher too, or with a modpack that changes its name, and Roblox opened with Bloxstrap. If you have more than one Minecraft, the match goes to the right one.
+- **Held at an FPS limit.** If a limit is what stops your FPS I tell you, even when it's in the NVIDIA panel or in Minecraft. Those matches stay out of the comparison with and without preparing the PC.
+- **Memory read correctly.** With some motherboards I was reading half the speed: now it's the real one. And if the memory is soldered I no longer suggest adding more.
+- **You can close the window while I prepare the PC.** The game still starts and I stay next to the clock.
+- **More than 100 fixes.** I had the whole app read again piece by piece. The ones you notice most: on first start the buttons always stay visible, even on a small laptop; the advice is more accurate for laptops, mini PCs and two screens; heavy checks wait until the match is over.
+
 ## 6.2
 
 OkCapo follows the health of your PC day by day, and warns you before a problem gets serious.
@@ -52,13 +83,13 @@ Keys are here. And OkCapo speaks English too, walks you through the BIOS and mak
 - **Controller and audio.** A new page: it recognises your controller, tests whether the sticks are worn, warns you if the battery is low or the game sees two of them. It also checks microphone and headphones: muted, too quiet, blocked by Windows. Your voice is not recorded.
 - **Keyboard and mouse.** A new page: one click fixes what can be fixed. If a key types the letter more than once, test it there and OkCapo corrects the part that depends on Windows. What you type is never read or saved.
 - **What causes the stutters.** On the Last match page turn on "Record the next match" and start the game from OkCapo: Windows asks you to confirm. When the match ends you read what made the game wait, how many times and how much time you lost, with the fix next to it when there is one. If it isn't sure, it says it doesn't know. It only reads and sends nothing. Never with Riot games, and on FiveM ask the server first.
-- **Easier.** On the Improve page explanations are short: press "More" to read the rest. At the top there is a single button, "You do it", and OkCapo does everything.
+- **Easier.** On the Improve page explanations are short: press "More" to read the rest. At the top there is a single button, "Do it for me", and OkCapo does everything.
 - **Fewer processes, always.** In "While you play" you find what stays on all day and can start only when needed: programs that look for updates and widgets (where Windows allows it). If you want, it also groups the Windows services. You choose, it applies after a restart, then it counts again and tells you if it helped. Lowering the number alone gives no FPS.
 - **More changes that succeed.** If Windows refuses one, the others stay done and OkCapo tells you which one failed and why.
 - **Help.** Write what's happening or let OkCapo read a picture of the error: if it knows it, you get the steps to fix it. The picture stays on your PC. If that's not enough, it prepares a request to bring to our Discord.
 - **EA app games, like FIFA.** OkCapo now lets the EA app open them. Before, it opened the game's file, and EA's anti-cheat could stop with "Security Violation".
 - **EA and Ubisoft games bought on Steam or Epic.** Their maker's program now stays open: closing it could make them start badly.
-- **More space.** Clean-up now also covers Spotify's memory, Chrome's AI model and old installers in Downloads.
+- **More space.** Cleanup now also covers Spotify's memory, Chrome's AI model and old installers in Downloads.
 - **Memory back to factory.** If some guide turned memory compression off, OkCapo notices and turns it back on with one click. If the disk is encrypted it tells you, and reminds you to keep the recovery key.
 - **You see what needs the key first.** The buttons that need it carry a padlock, so you don't find out after pressing them.
 - **Undo always works.** History, going back and uninstalling never ask for the key.
