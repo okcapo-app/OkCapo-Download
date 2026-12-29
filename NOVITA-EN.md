@@ -1,5 +1,28 @@
 # What's new in OkCapo
 
+## 6.7
+
+More honest numbers with FiveM, and I only call a repair done if it holds.
+
+- **FiveM: every server has its own numbers.** Next to the FPS you read the server's name, and I only compare the match with others on that server. Earlier matches don't say where you were: you can see them, but I don't compare them.
+- **FiveM: loading no longer counts.** The loading screen pushed the average up: now it stays out. If it was in your last match, I correct it by myself and tell you the old number too.
+- **FiveM: your first time in a city.** If FiveM is still downloading the server's files, I tell you. You can see that match, but I don't compare it with the others.
+- **Game left open: it no longer counts.** If nobody touches the mouse, keyboard or controller for a quarter of an hour, that time stays out of the match, the comparisons and the tips. I only look at how long you've been still, never at which keys you press. If you were playing, press "I was there: always count" in the report card.
+- **Spotify stays open with FiveM.** With FiveM and RedM I no longer close it. And in "While you play", next to "Always keep open", you choose the programs I must never close.
+- **If you record clips, the NVIDIA overlay stays.** If you play FiveM or you're recording, I no longer tell you to turn it off.
+- **Repaired, but only if it holds.** After fixing a USB port, a controller or the Wi-Fi I watch it for a minute, and only then do I say it's fine. If the same fault comes back twice in a month I don't try again: I tell you what to do by hand.
+- **Clearer alerts.** If I find a problem the alert says its name, and if you press it you go right there. I only say "everything's fine" when it's true.
+- **Hot graphics card: no alarm for a single match.** I warn you if it slows down from the heat on several days. In "PC health" you can read how the month went.
+- **Memory: clearer BIOS steps.** I tell you to pick the line that shows your speed, not "profile 1". With DDR5 memory the screen can stay black for up to 15 minutes: now I tell you first, so you don't switch off halfway.
+- **Stutters are counted the same way at high and low FPS.** Before, slower PCs had some missed.
+- **Your last five matches also keep one line per second.** It's in the data folder: only times and numbers, never names.
+- **Test what really helps.** A new switch in "While you play": I turn one change off and on at a time and see if it gives FPS in that game. The one that makes it run worse stays off only there. It's off until you turn it on.
+- **Alerts: "Don't tell me again".** If you don't need a minor alert, turn off just that one: right-click the icon next to the clock, or go to Settings. Urgent ones can't be turned off.
+- **BIOS with 13th and 14th gen Intel: fixed a mistake.** On newer versions of Windows I told you to update the BIOS even if you were already fine. Now I read the right number, and if I'm not sure I tell you, instead of sending you into the BIOS.
+- **In games where you risk a ban I don't write to the settings.** PUBG, Valorant and Apex, for example: I tell you what's worth changing, and you do it from the game menu.
+- **Asking for help is easier.** In "Help" you read the request before copying it, and it fits in a single Discord message. I remove your account name, nickname, folders and the servers I know by myself.
+- **How it went, ready to paste in chat.** In "Last match" press "Copy how it went": you get a short text with your FPS.
+
 ## 6.6
 
 Just one fix: I no longer stop after a match.

@@ -1,5 +1,28 @@
 # Novità di OkCapo
 
+## 6.7
+
+Numeri più onesti con FiveM, e una riparazione la dico riuscita solo se tiene.
+
+- **FiveM: ogni server ha i suoi numeri.** Accanto agli FPS leggi il nome del server, e confronto la partita solo con le altre su quel server. Le partite di prima non dicono dove eri: le vedi, ma non le confronto.
+- **FiveM: il caricamento non conta più.** La schermata di caricamento gonfiava la media: adesso resta fuori. Se era dentro la tua ultima partita, la correggo da sola e ti dico anche il numero di prima.
+- **FiveM: la prima volta in una città.** Se FiveM sta ancora scaricando i file del server te lo dico. Quella partita la vedi, ma non la confronto con le altre.
+- **Gioco lasciato aperto: non conta più.** Se per un quarto d'ora nessuno tocca mouse, tastiera o controller, quel tempo resta fuori dalla partita, dai confronti e dai consigli. Guardo solo da quanto sei fermo, mai quali tasti premi. Se invece giocavi, nella pagella premi "C'ero: conta sempre".
+- **Spotify resta aperto con FiveM.** Con FiveM e RedM non lo chiudo più. E in "Mentre giochi", accanto a "Tieni sempre aperti", scegli tu i programmi che non devo chiudere mai.
+- **Se registri le clip, il riquadro NVIDIA resta.** Se giochi a FiveM o stai registrando, non ti dico più di spegnerlo.
+- **Riparato, ma solo se tiene.** Dopo aver sistemato una presa USB, un controller o il Wi-Fi guardo per un minuto che regga, e solo allora dico che è a posto. Se lo stesso guasto torna due volte in un mese non ci riprovo: ti dico cosa fare con le mani.
+- **Avvisi più chiari.** Se trovo un problema l'avviso ne dice il nome, e se lo premi arrivi proprio lì. "Tutto a posto" lo dico solo quando è vero.
+- **Scheda video calda: niente allarmi per una partita sola.** Ti avviso se rallenta per il caldo in più giorni. In "Salute del PC" leggi com'è andato il mese.
+- **Memoria: passi più chiari nel BIOS.** Ti dico di scegliere la riga con scritta la tua velocità, non "il profilo 1". Con la memoria DDR5 lo schermo può restare nero fino a 15 minuti: adesso te lo dico prima, così non spegni a metà.
+- **Gli scatti si contano allo stesso modo con tanti e con pochi FPS.** Prima chi andava piano ne vedeva contati meno.
+- **Delle ultime cinque partite resta anche una riga al secondo.** Sta nella cartella dei dati: solo ore e numeri, mai nomi.
+- **Prova cosa aiuta davvero.** È un interruttore nuovo in "Mentre giochi": spengo e riaccendo una modifica alla volta e guardo se in quel gioco dà FPS. Quella che lo fa andare peggio la tengo spenta solo lì. È spento finché non lo accendi.
+- **Avvisi: "Non dirmelo più".** Se un avviso leggero non ti serve, spegni solo quello: tasto destro sull'icona vicino all'orologio, o in Impostazioni. Quelli urgenti non si spengono.
+- **BIOS con Intel di 13ª e 14ª generazione: corretto un errore.** Sui Windows più nuovi ti dicevo di aggiornare il BIOS anche se eri già a posto. Adesso leggo il numero giusto, e se non sono sicura te lo dico, invece di farti toccare il BIOS.
+- **Nei giochi dove rischi il ban non scrivo nelle impostazioni.** Per esempio PUBG, Valorant e Apex: ti dico cosa conviene, e lo cambi tu dal menu del gioco.
+- **Chiedere aiuto è più facile.** In "Assistenza" leggi la richiesta prima di copiarla, e ci sta in un solo messaggio di Discord. Tolgo da sola il nome del tuo account, il nickname, le cartelle e i server che conosco.
+- **Com'è andata, da incollare in chat.** In "Ultima partita" premi "Copia com'è andata": hai un testo corto con i tuoi FPS.
+
 ## 6.6
 
 Una correzione sola: dopo una partita non mi fermo più.
