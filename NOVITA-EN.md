@@ -1,5 +1,11 @@
 # What's new in OkCapo
 
+## 6.6
+
+Just one fix: I no longer stop after a match.
+
+- **Checks and updates no longer stop after a match.** In 6.5, after the first match or a full-screen video, I stopped checking your PC's health and looking for new versions until the next time you turned it on. That was my mistake. Now I start again by myself as soon as you finish. Preparing the PC and measuring your matches always worked.
+
 ## 6.5
 
 FiveM measured right, and an honest comparison between a prepared PC and an unprepared one.

@@ -1,5 +1,11 @@
 # Novità di OkCapo
 
+## 6.6
+
+Una correzione sola: dopo una partita non mi fermo più.
+
+- **Controlli e aggiornamenti non si fermano più dopo una partita.** Nella 6.5, dopo la prima partita o un video a schermo intero, smettevo di controllare la salute del PC e di cercare le versioni nuove finché non lo riaccendevi. Era un errore mio. Adesso riparto da sola appena hai finito. Preparare il PC e misurare le partite ha sempre funzionato.
+
 ## 6.5
 
 FiveM misurato giusto, e un confronto onesto tra PC preparato e non preparato.
