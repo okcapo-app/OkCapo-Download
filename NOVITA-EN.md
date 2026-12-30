@@ -1,5 +1,54 @@
 # What's new in OkCapo
 
+## 6.8
+
+Now I explain warnings one step at a time, and your own matches show whether I helped.
+
+- **Press "How to do it" on a warning.** You'll see what it means, why it matters, what you need and the steps to follow.
+- **Did I help?** I measure your matches, fix the PC and measure again: you see the before and the after, even if nothing changes. In a hurry? Press "Fix now". So far I've only tried it on fake matches.
+- **"Graphics card ready" for FiveM: now it goes in the right place.** Before, it ended up in a profile FiveM doesn't use: it looked on, but the game never saw it. If you had it on, with a key I fix it by myself once FiveM is closed, and while you play the card may run hotter and use more power. I've only tried it with a fake FiveM and a fake driver: if you use it, tell me how it went. "Only one frame queued" is now a separate choice, because it can lower your FPS.
+- **FPS cap, even on odd numbers.** Does the game sit at 131 or 222 most of the time? That's a cap, and I no longer blame the processor. If I'm in doubt, I say so.
+- **What was using the graphics card.** If it was at its limit and another program was taking a piece of it, your last match shows which one.
+- **Graphics errors in GTA V, FiveM and Red Dead 2.** In "Help" type the code or give me the photo: if I know it, you'll see what to try.
+
+Faults I now recognize (not tried on a real fault yet):
+
+- **Graphics card that freezes.** If it happens on different days, or many times in one day, you get the steps in order.
+- **A drive that's failing.** If an NVMe SSD gives new errors I warn you, so you can copy what matters. If it gets much hotter than before, it's in "PC health". I see much less of other drives, SATA and USB: always keep a copy.
+- **Graphics card fan not spinning.** If the card is very hot and the fan has stopped, I warn you after the match. Not every card lets me see it, though.
+
+BIOS and PC parts:
+
+- **Memory or graphics card in the wrong place.** You get the steps to move them, without buying anything. With recent Radeon and Intel Arc cards Windows doesn't say how the card is fitted: you'll see how to check it yourself.
+- **Did the BIOS help?** If you turn on Resizable BAR or the memory speed, after a few matches you see the FPS from before and now, even if they're the same.
+- **Secure Boot and the security chip: ask a technician.** If a game needs them I still tell you, but the BIOS page no longer has the steps to turn them on yourself: if something goes wrong there isn't always a way back. It says what to tell the technician.
+- **Laptops and Ryzen 9.** You'll see if the laptop holds the graphics card back, or if a Ryzen 9 is missing something for games. On laptops you can turn on "More power for the graphics card", in "While you play": I try it every other match, and where it does worse I turn it off. I haven't tried any of this on real PCs like these yet: if you have one, tell me how it went.
+
+New repairs, with a key (tested on Windows machines broken on purpose, not yet on someone's own PC):
+
+- **Programs that open blank.** If WebView2, a Microsoft part, is missing, I download the original and put it back.
+- **Missing drivers.** I get Windows to put them back. If it doesn't have them, you'll see where to look.
+- **Temporary files folder.** If it's gone, some programs won't install or start: I put it back, empty, where it was.
+- **Windows recovery turned off.** You need it the day Windows won't start, so I turn it back on. Did you turn it off on purpose? Press "Leave it off".
+- **Hosts file blocking Steam, Discord or Microsoft.** You read the lines and, if you want, I turn off only those.
+- **PC that wakes up by itself.** You see what wakes it, and I take that permission away. You can undo it from "History". I haven't tried actually taking it away yet.
+
+Other things:
+
+- If NVIDIA Broadcast is open, I point it out: it uses the same card as the game. With an RTX 20 or 30 and DLSS set to "Recommended", you'll see how to pick the lighter one.
+- If a guide told Windows to use only part of the processor, you get the command to use all of it again. Microsoft's commands to turn its defenses back on are there too.
+- Two kinds of Windows faults I don't fix, but you'll see what to do: errors Microsoft has already admitted, and Windows giving an error when a program asks what parts the PC has.
+- Next to the FPS I note the memory once a minute, to see if that's what slows the game down. It stays on your PC, only times and numbers.
+- I no longer say the memory is full just because little of it is free.
+- Warzone 2100 no longer gets the tips for Warzone, and the same goes for other games with similar names.
+- In THE FINALS you can put back the settings an old version had changed.
+- For EA anticheat errors I no longer make you uninstall anything. For graphics drivers you'll see which versions to skip.
+- I write "everything as it was" only after checking again, also when you put back network, updates, audio and time. If something didn't come back, you can try again.
+- If your choices get damaged, I tell you. Before, I started from scratch without saying anything.
+- If you remove me from the PC, I also take away what Repair had noted in the Registry.
+- The lines that promised too much are gone. And if I find nothing to fix, you'll see it before you put in a key.
+- I've only tried NVIDIA Broadcast, THE FINALS and the Registry clean-up on fake ones: if you use them, tell me how it went.
+
 ## 6.7
 
 More honest numbers with FiveM, and I only call a repair done if it holds.
@@ -35,7 +84,7 @@ FiveM measured right, and an honest comparison between a prepared PC and an unpr
 
 - **FiveM measured right.** When you join a server FiveM can close and reopen by itself: now I count the match, not the menu before it.
 - **Repair: I fix Windows problems for you.** The check recognizes twelve kinds: updates that won't install, sound that stopped, a disk with errors, a stuck printer, a Microsoft part a game is missing and more. You choose which ones to fix and press "Repair". First you read what I do, how long it takes and whether it can be undone.
-- **What's holding your PC back.** In "While you play", on desktop PCs, you can run a 2 to 7 minute test with the game open. I slow down the graphics card and the processor for a few seconds at a time, never by more than 12%, and see which one makes FPS drop. So you know which of the two is worth changing before you spend money. If the numbers aren't clear, I tell you. At the end everything goes back the way it was.
+- **What's holding your PC back.** In "While you play", on desktop PCs, you can run a 2 to 7 minute test with the game open. I slow down the graphics card and the processor for a few seconds at a time, never by more than 12%, and see which one makes FPS drop. It gives you an idea of which of the two is holding you back, before you spend money. If the numbers aren't clear, I tell you. At the end everything goes back the way it was.
 - **I no longer slow down other programs.** Until now I kept them quiet while you played. I was never able to prove that it helps, so I stopped. Only heavy tasks, like Blender or OneDrive, move to the background.
 - **With and without preparing the PC: a fairer comparison.** I only count matches with the same graphics and the same resolution. If you lowered them yourself, I don't take credit for those extra FPS. I also tell you how many matches I left out and why. Matches prepared before this version no longer count, because back then I also slowed down other programs: the count starts over.
 - **Services turned off: I tell you which one and what to press.** If a FiveM server won't let you in because a part of Windows is off, you read its exact name, where it is and what to press, one step at a time. Some of them I can turn back on, if you say yes.
@@ -66,7 +115,7 @@ OkCapo follows the health of your PC day by day, and warns you before a problem 
 
 - **PC health.** A new page in the menu: disk space, disk wear and temperature, laptop battery and graphics card heat during matches, with a chart for each one.
 - **Early warnings.** I tell you if the disk is filling up and in how many days, if the graphics card runs hotter than before, if a disk wears out fast or if the battery is dropping. The first comparisons need at least a week of diary.
-- **What to buy.** A page that looks at the parts in your PC and at your measured matches: it tells you the free things first, then the purchase you would feel the most, and the ones that would waste your money. No prices and no shops.
+- **What to buy.** A page that looks at the parts in your PC and at your measured matches: it tells you the free things first, then which purchase is worth starting with, and the ones that would waste your money. No prices and no shops.
 - **A spare copy every day.** The previous values and your choices have a copy for the last 14 days: if a file gets damaged, OkCapo starts again from the good one and you can still undo everything.
 - **It all stays here.** The diary is a file on your PC and is not sent to anyone.
 - **More than 150 fixes.** We went through the whole app piece by piece, with new tests for every mistake we found. Here are the ones you'll notice most.
@@ -99,12 +148,12 @@ Easier to read, and you can show your FPS.
 
 Keys are here. And OkCapo speaks English too, walks you through the BIOS and makes the same improvements on every PC.
 
-- **The key.** The PC check, the score, the explanations, the network test and the BIOS advice are free. Fixing the PC, getting games ready and measuring FPS needs a key, which works on one PC. It goes on the "Your key" page.
+- **The key.** The PC check, the score, the explanations, the network test and the BIOS advice are free. Fixing what can be fixed from Windows, getting games ready and measuring FPS needs a key, which works on one PC. It goes on the "Your key" page.
 - **New menu.** Every page is on the left, in three groups: For gaming, PC care, If you need it. Next to them you see your PC's numbers, like the score and the programs that start by themselves. Type what you want at the top and go straight there.
-- **You can still get more FPS.** In "Your PC" you see, game by game, what still costs you FPS. Press "Do it for me" and OkCapo changes the game's settings by itself; "Do it all for me" does every game at once. With the game closed, a copy of what was there, and undo. If a game doesn't allow it, it tells you what to change. If you pick the good-looking graphics, it stops reminding you.
+- **Settings that are still heavy.** In "Your PC" you see, game by game, which ones are worth changing. Press "Do it for me" and OkCapo changes the game's settings by itself; "Do it all for me" does every game at once. With the game closed, a copy of what was there, and undo. If a game doesn't allow it, it tells you what to change. If you pick the good-looking graphics, it stops reminding you.
 - **A check every day.** If you say "Take care of everything", OkCapo checks the PC again every day, when you're not using it. If an update wipes a game's settings it puts them back, and it tells you if OkCapo itself has a problem.
 - **A color for everything.** Every section has its own color, the same in the menu, the title and the notices: purple for FPS, blue for updates, red for security.
-- **Maximum boost.** While you play the processor stays ready, and USB, graphics card and Wi-Fi don't go to sleep: it helps against stutter and delay. When you quit, your previous plan comes back. It stays off on laptops and on processors it would hurt.
+- **Maximum boost.** While you play the processor stays ready, and USB, graphics card and Wi-Fi don't go to sleep: it can help with stutters, but there's no guarantee. When you quit, your previous plan comes back. It stays off on laptops and on processors it would hurt.
 - **Your own menu.** Move, enlarge or hide the menu items and the tiles in "Your PC". The menu reacts to the mouse in three ways: glass drop, lens or tech. Choose from the pencil at the top.
 - **Processes, live.** In "Your PC" you see how many there are, whose they are and what they use. You can close the ones from programs right there; not the ones games and security need.
 - **It tells you when to restart.** Almost everything works right away. If a change only starts after a restart, you read it at the bottom, with a button to do it when you like.
@@ -267,11 +316,11 @@ Also fixed:
 
 ## 4.3
 
-The power version: components, laptops and real reasons.
+Components, laptops and real reasons.
 
 - **Why FPS dropped.** After a measured match, under the chart there's the likely reason for the worst moment: memory almost full, slow drive, processor slowed down, a program that was working. If there was nothing strange on the PC, it says so.
 - **Just one thing to do.** At the top of Play you see the most important thing, with its button. What's already fine takes one line.
-- **NVIDIA graphics card ready for the game.** Two NVIDIA Control Panel settings, just for that game: full speed and, in DirectX 11 games like FiveM, only one frame queued. With FiveM it's there right away, with other games after the first match with OkCapo on. It mainly gives steadier frames and less delay, not many more FPS. It starts off, you turn it on and it can be undone.
+- **NVIDIA graphics card ready for the game.** Two NVIDIA Control Panel settings, just for that game: they ask the card not to slow down and, in DirectX 11 games, to queue only one frame. Your inputs may respond sooner, but FPS may stay the same or drop a little. It starts off, you turn it on and it can be undone.
 - **PCs with two graphics cards.** If the game uses the slower integrated one, it tells you and fixes it with a button.
 - **Laptops.** It warns you if you're playing on battery or with power saving on, and tells you where to find your brand's Performance mode.
 - **New checks:** the real processor speed, measured with real work, and Resizable BAR, recommended only where the manufacturers support it.

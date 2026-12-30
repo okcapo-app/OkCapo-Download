@@ -1,5 +1,54 @@
 # Novità di OkCapo
 
+## 6.8
+
+Adesso gli avvisi te li spiego un passo alla volta, e dalle tue partite vedi se sono servita.
+
+- **Premi "Come si fa" su un avviso.** Leggi cosa vuol dire, perché conta, cosa ti serve e i passi da fare.
+- **Sono servita?** Misuro le tue partite, sistemo il PC e le rimisuro: vedi il prima e il dopo, anche se non cambia niente. Se hai fretta premi "Sistema subito". Per ora l'ho provata solo su partite finte.
+- **"Scheda video pronta" per FiveM: adesso va nel posto giusto.** Prima finiva in un profilo che FiveM non usa: sembrava accesa, ma il gioco non la vedeva. Se l'avevi accesa, con la chiave la sistemo da sola a FiveM chiuso, e mentre giochi la scheda può scaldare e consumare di più. L'ho provata solo con FiveM e driver finti: se la usi, dimmi com'è andata. "Una sola immagine in coda" adesso la scegli a parte, perché può togliere FPS.
+- **Limite di FPS, anche su numeri strani.** Il gioco sta quasi sempre fermo a 131 o a 222? È un limite, e non do più la colpa al processore. Se ho un dubbio lo scrivo.
+- **Chi usava la scheda video.** Se era al massimo e un altro programma se ne prendeva un pezzo, nell'ultima partita leggi quale.
+- **Errori grafici di GTA V, FiveM e Red Dead 2.** In "Assistenza" scrivi il codice o dammi la foto: se lo conosco, leggi cosa provare.
+
+Guasti che adesso riconosco (su un guasto vero non li ho ancora provati):
+
+- **Scheda video che si blocca.** Se succede in giorni diversi, o tante volte in un giorno, trovi i passi in ordine.
+- **Disco che cede.** Se un SSD NVMe dà errori nuovi ti avviso, così copi le cose importanti. Se scalda molto più di prima lo leggi in "Salute del PC". Degli altri dischi, SATA e USB, vedo molto meno: tieni sempre una copia.
+- **Ventola della scheda video ferma.** Se la scheda è molto calda e la ventola non gira più, ti avviso dopo la partita. Non tutte le schede però me lo fanno vedere.
+
+BIOS e pezzi del PC:
+
+- **Memoria o scheda video nel posto sbagliato.** Trovi i passi per spostarle, senza comprare niente. Con le Radeon più recenti e le Intel Arc Windows non dice com'è messa la scheda: leggi come guardare tu.
+- **Il BIOS è servito?** Se accendi Resizable BAR o la velocità della memoria, dopo qualche partita vedi gli FPS di prima e di adesso, anche se sono uguali.
+- **Avvio protetto e chip di sicurezza: dal tecnico.** Se un gioco li chiede te lo dico ancora, ma nella pagina BIOS non trovi più i passi per accenderli da solo: se qualcosa va storto non sempre si torna indietro. C'è scritto cosa dire al tecnico.
+- **Portatili e Ryzen 9.** Leggi se il portatile tiene bassa la scheda video, o se a un Ryzen 9 manca qualcosa per i giochi. Sui portatili puoi accendere "Più corrente alla scheda video", in "Mentre giochi": la provo una partita sì e una no, e dove va peggio la spengo. Su PC veri così non ho ancora provato niente: se ne hai uno, dimmi com'è andata.
+
+Riparazioni nuove, con la chiave (provate su Windows rotti apposta, non ancora sul PC di qualcuno):
+
+- **Programmi che si aprono bianchi.** Se manca WebView2, un pezzo di Microsoft, scarico quello originale e lo rimetto.
+- **Driver che mancano.** Li faccio rimettere a Windows. Se non li ha, leggi dove cercarli.
+- **Cartella dei file temporanei.** Se è sparita certi programmi non si installano o non partono: la rimetto vuota, dov'era.
+- **Ripristino di Windows spento.** Serve il giorno che Windows non parte più, e lo riaccendo. L'hai spento apposta? Premi "Lascialo spento".
+- **File hosts che blocca Steam, Discord o Microsoft.** Leggi le righe e, se vuoi, spengo solo quelle.
+- **PC che si sveglia da solo.** Vedi chi lo sveglia e gli tolgo il permesso. Si annulla da "Cronologia". Toglierlo davvero non l'ho ancora provato.
+
+Altre cose:
+
+- Se NVIDIA Broadcast è aperto te lo segno: usa la stessa scheda del gioco. Con una RTX 20 o 30 e il DLSS su "Consigliato" leggi come mettere quello più leggero.
+- Se una guida ha detto a Windows di usare solo una parte del processore, trovi il comando per tornare a usarlo tutto. Ci sono anche quelli di Microsoft per riaccendere le sue difese.
+- Due tipi di guasti di Windows non li aggiusto, ma leggi cosa fare: gli errori che Microsoft ha già ammesso, e Windows che dà errore quando un programma gli chiede che pezzi ha il PC.
+- Accanto agli FPS segno la memoria una volta al minuto, per capire se è lei che rallenta il gioco. Resta sul tuo PC, solo ore e numeri.
+- Non dico più che la memoria è piena solo perché ce n'è poca libera.
+- Warzone 2100 non prende più i consigli di Warzone, e così gli altri giochi col nome simile.
+- In THE FINALS puoi rimettere le impostazioni che una versione vecchia aveva cambiato.
+- Con gli errori dell'anticheat di EA non ti faccio più disinstallare niente. Per i driver video leggi quali versioni saltare.
+- Scrivo "tutto com'era" solo dopo aver ricontrollato, anche quando rimetti rete, aggiornamenti, audio e ora. Se una cosa non è tornata puoi riprovare.
+- Se le tue scelte si rovinano te lo dico. Prima ripartivo da zero in silenzio.
+- Se mi togli dal PC, porto via anche quello che Ripara aveva segnato nel Registro.
+- Via le frasi che promettevano troppo. E se non trovo niente da sistemare lo leggi prima di mettere una chiave.
+- NVIDIA Broadcast, THE FINALS e la pulizia del Registro li ho provati solo per finta: se li usi, dimmi com'è andata.
+
 ## 6.7
 
 Numeri più onesti con FiveM, e una riparazione la dico riuscita solo se tiene.
@@ -35,7 +84,7 @@ FiveM misurato giusto, e un confronto onesto tra PC preparato e non preparato.
 
 - **FiveM misurato giusto.** Quando entri in un server FiveM può chiudersi e riaprirsi da solo: adesso conto la partita, non il menu di prima.
 - **Ripara: ti sistemo i guai di Windows.** Il controllo ne riconosce di dodici tipi: aggiornamenti che non si installano, audio fermo, disco con errori, stampante bloccata, un pezzo di Microsoft che manca a un gioco e altri. Scegli tu quali sistemare e premi "Ripara". Prima leggi cosa faccio, quanto ci metto e se si può annullare.
-- **Cosa frena il tuo PC.** In "Mentre giochi", sui PC fissi, puoi fare una prova da 2 a 7 minuti con il gioco aperto. Rallento per pochi secondi la scheda video e il processore, mai più del 12%, e guardo quale fa scendere gli FPS. Così sai quale dei due ti conviene cambiare, prima di spendere. Se dal conto non si capisce, te lo dico. Alla fine torna tutto com'era.
+- **Cosa frena il tuo PC.** In "Mentre giochi", sui PC fissi, puoi fare una prova da 2 a 7 minuti con il gioco aperto. Rallento per pochi secondi la scheda video e il processore, mai più del 12%, e guardo quale fa scendere gli FPS. Ti dà un'idea di quale dei due frena, prima di spendere. Se dal conto non si capisce, te lo dico. Alla fine torna tutto com'era.
 - **Gli altri programmi non li freno più.** Prima, mentre giocavi, li mettevo in silenzio. Non ho mai potuto dimostrare che aiuta, quindi ho smesso. In secondo piano passano solo i lavori pesanti, come Blender o OneDrive.
 - **Con e senza preparare il PC: confronto più giusto.** Conto solo le partite con la stessa grafica e la stessa risoluzione. Se l'hai abbassata tu, quegli FPS in più non me li prendo io. Ti dico anche quante partite ho lasciato fuori e perché. Le partite preparate prima di questa versione non contano più, perché allora frenavo anche gli altri programmi: il conto riparte.
 - **Servizi spenti: ti dico quale e cosa premere.** Se un server FiveM non ti fa entrare perché un pezzo di Windows è spento, leggi il nome esatto, dove si trova e cosa premere, un passo alla volta. Certi li riaccendo io, se mi dici di sì.
@@ -66,7 +115,7 @@ OkCapo segue la salute del PC giorno per giorno, e ti avvisa prima che un proble
 
 - **Salute del PC.** Una pagina nuova nel menu: spazio sul disco, consumo e temperatura dei dischi, batteria dei portatili e calore della scheda video in partita, con un grafico per ognuno.
 - **Avvisi in anticipo.** Ti dico se il disco si sta riempiendo e tra quanti giorni, se la scheda video scalda più di prima, se un disco si consuma in fretta o se la batteria cala. Per i primi confronti serve almeno una settimana di diario.
-- **Cosa comprare.** Una pagina che guarda i pezzi del tuo PC e le partite misurate: ti dice prima le cose gratis, poi la spesa che si sente di più, e quelle in cui butteresti i soldi. Niente prezzi e niente negozi.
+- **Cosa comprare.** Una pagina che guarda i pezzi del tuo PC e le partite misurate: ti dice prima le cose gratis, poi da quale spesa conviene partire, e quelle in cui butteresti i soldi. Niente prezzi e niente negozi.
 - **Una copia di riserva ogni giorno.** I valori di prima e le tue scelte hanno una copia per gli ultimi 14 giorni: se un file si rovina, OkCapo riparte da quella buona e puoi ancora annullare tutto.
 - **Tutto resta qui.** Il diario è un file sul tuo PC e non viene mandato a nessuno.
 - **Più di 150 correzioni.** Abbiamo riletto tutta l'app pezzo per pezzo, con prove nuove per ogni errore trovato. Qui sotto quelle che noti di più.
@@ -99,12 +148,12 @@ Si legge meglio, e i tuoi FPS li puoi far vedere.
 
 Arriva la chiave. E OkCapo parla anche inglese, ti accompagna nel BIOS e fa su ogni PC le stesse migliorie.
 
-- **La chiave.** Il controllo del PC, il voto, le spiegazioni, la prova della rete e i consigli per il BIOS sono gratis. Per sistemare il PC, preparare i giochi e misurare gli FPS serve una chiave, che vale per un PC. Si mette nella pagina "La tua chiave".
+- **La chiave.** Il controllo del PC, il voto, le spiegazioni, la prova della rete e i consigli per il BIOS sono gratis. Per sistemare quello che si può da Windows, preparare i giochi e misurare gli FPS serve una chiave, che vale per un PC. Si mette nella pagina "La tua chiave".
 - **Menu nuovo.** Tutte le pagine sono a sinistra, divise in tre gruppi: Per giocare, Cura il PC, Se serve. Accanto trovi i numeri del tuo PC, come il voto e i programmi che partono da soli. In cima scrivi cosa cerchi e ci arrivi subito.
-- **Puoi fare ancora più FPS.** In "Il tuo PC" trovi, gioco per gioco, cosa pesa ancora sugli FPS. Premi "Fallo tu" e OkCapo cambia le impostazioni del gioco da sola; con "Fai tutto tu" le cambia in tutti insieme. A gioco chiuso, con una copia di prima, e si annulla. Se un gioco non lo permette, ti dice cosa cambiare. Se scegli la grafica bella, smette di ricordartelo.
+- **Impostazioni ancora pesanti.** In "Il tuo PC" trovi, gioco per gioco, quali voci conviene cambiare. Premi "Fallo tu" e OkCapo cambia le impostazioni del gioco da sola; con "Fai tutto tu" le cambia in tutti insieme. A gioco chiuso, con una copia di prima, e si annulla. Se un gioco non lo permette, ti dice cosa cambiare. Se scegli la grafica bella, smette di ricordartelo.
 - **Controllo ogni giorno.** Se dici "Pensa a tutto tu", OkCapo ricontrolla il PC ogni giorno, quando non lo usi. Se un aggiornamento cancella le impostazioni di un gioco le rimette, e ti avvisa se è lei ad avere un problema.
 - **Un colore per ogni cosa.** Ogni sezione ha il suo colore, uguale nel menu, nel titolo e negli avvisi: viola per gli FPS, blu per gli aggiornamenti, rosso per la sicurezza.
-- **Spinta massima.** Finché giochi il processore resta pronto, e USB, scheda video e Wi-Fi non vanno a riposo: serve contro scatti e ritardo. Quando esci torna il piano di prima. Sui portatili, e sui processori a cui farebbe male, resta spenta.
+- **Spinta massima.** Finché giochi il processore resta pronto, e USB, scheda video e Wi-Fi non vanno a riposo: può aiutare contro gli scatti, ma non è detto. Quando esci torna il piano di prima. Sui portatili, e sui processori a cui farebbe male, resta spenta.
 - **Il menu lo fai tu.** Sposta, ingrandisci o nascondi le voci e i riquadri di "Il tuo PC". Il menu risponde al mouse in tre modi: goccia di vetro, lente o tecnologico. Si sceglie dalla matita in alto.
 - **I processi, dal vivo.** In "Il tuo PC" vedi quanti sono, di chi sono e quanto usano. Quelli dei programmi li chiudi da lì; quelli che servono ai giochi e alla sicurezza no.
 - **Ti dice quando riavviare.** Quasi tutto vale subito. Se una modifica parte solo dopo il riavvio, lo leggi in basso con il pulsante per farlo quando vuoi.
@@ -267,11 +316,11 @@ Sistemato anche:
 
 ## 4.3
 
-La versione della potenza: componenti, portatili e motivi veri.
+Componenti, portatili e motivi veri.
 
 - **Perché gli FPS sono scesi.** Dopo una partita misurata, sotto il grafico c'è il motivo probabile del momento peggiore: memoria quasi finita, disco lento, processore rallentato, un programma che lavorava. Se nel PC non c'era niente di strano, lo dice.
 - **Una cosa sola da fare.** In cima a Gioca vedi la cosa più importante, con il suo pulsante. Quello che è già a posto sta in una riga.
-- **Scheda video NVIDIA pronta per il gioco.** Due voci del Pannello di controllo NVIDIA, solo per quel gioco: velocità piena e, nei giochi DirectX 11 come FiveM, una sola immagine in coda. Con FiveM c'è subito, con gli altri giochi dopo la prima partita con OkCapo accesa. Dà soprattutto immagini più regolari e meno ritardo, non tanti FPS in più. Parte spenta, la accendi tu e si annulla.
+- **Scheda video NVIDIA pronta per il gioco.** Due voci del Pannello di controllo NVIDIA, solo per quel gioco: chiedono alla scheda di non rallentare e, nei giochi DirectX 11, di tenere in coda una sola immagine. I comandi possono rispondere prima, ma gli FPS possono restare uguali o scendere un po'. Parte spenta, la accendi tu e si annulla.
 - **PC con due schede video.** Se il gioco usa quella integrata, più lenta, te lo dice e lo sistema con un pulsante.
 - **Portatili.** Ti avvisa se giochi a batteria o con il risparmio energia acceso, e ti dice dove si trova la modalità Prestazioni della tua marca.
 - **Controlli nuovi:** la velocità vera del processore, misurata con un lavoro vero, e Resizable BAR, consigliato solo dove i produttori lo prevedono.
