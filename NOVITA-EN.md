@@ -1,5 +1,33 @@
 # What's new in OkCapo
 
+## 6.9
+
+I start with your PC and get the game ready however you open it. And I spot problems I used to miss.
+
+- **I start with the PC, no window.** Only the icon near the clock stays. If you don't want that, turn me off in "Settings". If you'd already turned me off, I stay off.
+- **Open the game however you like.** From Steam, the desktop, wherever: with a key I get the PC ready all the same. So if "Start on its own" is on, you won't see the "Play" button any more. Turn it off and the button comes back. Did you press "Play" to close programs or measure FPS? In "While you play" turn on "Close them even if I open the game on my own" and "Measure every match on its own", just once. "Pause services" still needs the Windows prompt: it starts if you first press "Prepare the PC without starting the game".
+- **"Don't tell me again".** If a warning keeps showing up and you don't care about it, turn it off right there with one click. Turn it back on in "Settings".
+- **Stutters at a steady pace.** If the game stops for a moment at regular intervals, I tell you after two matches. If a program that reads the sensors is open and works at that same pace, I tell you what to turn off in it.
+- **Windows and other games.** If Windows was doing its maintenance during the match, or you'd left another game open, you'll read it at the end.
+- **Memory during a match.** If it was filling up, you see which programs were holding the most.
+- **Resizable BAR, only if you need it.** With an NVIDIA card I look at the games you have: if none of them uses it, I tell you to leave the BIOS alone. NVIDIA keeps it off in FiveM.
+- **NVIDIA settings left on.** High quality forced on every game, DLSS at full resolution, RTX HDR: I tell you where to turn them off. I only look there, the choice is yours.
+- **New logo.** The same one in the icon and in the window.
+
+Problems I can now spot (I haven't tried them on a real fault yet):
+
+- **A screen connected over USB.** It can cost a lot of FPS, even if you play on another screen.
+- **A USB device that disconnects while you play.** I tell you which one and how many times.
+- **Windows 10 and Xbox-type controllers.** For some people FPS collapse after a while. If you have that kind of controller you'll find what to try.
+
+Things I got wrong:
+
+- **"Processor always ready".** On PCs without a separate graphics card it now stays off: it could take power away from the graphics.
+- **Ryzen 9 9900X and 9950X.** I was taking points off over advice that tests don't agree on. Now I just mention it.
+- **Very fast memory on Ryzen 3000 and 5000.** Above 3800 you usually gain little or nothing: now I tell you where it makes sense to stop.
+
+When you activate your key, the key service records that PC, as it always has. Now I also use that to see how many PCs have OkCapo. No names and no files.
+
 ## 6.8
 
 Now I explain warnings one step at a time, and your own matches show whether I helped.

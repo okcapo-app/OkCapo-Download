@@ -1,5 +1,33 @@
 # Novità di OkCapo
 
+## 6.9
+
+Mi accendo da sola col PC e preparo il gioco comunque lo apri. E vedo guasti che prima mi scappavano.
+
+- **Mi accendo col PC, senza finestra.** Resta solo l'icona vicino all'orologio. Se non ti va, mi spegni in "Impostazioni". Se mi avevi già spenta, resto spenta.
+- **Apri il gioco come vuoi.** Da Steam, dal desktop, da dove ti pare: con la chiave preparo il PC lo stesso. Per questo, se "Parti da sola" è acceso, il tasto "Gioca" non lo vedi più. Se lo spegni torna. Prima premevi "Gioca" per chiudere i programmi o misurare gli FPS? In "Mentre giochi" accendi "Chiudili anche se il gioco lo apro io" e "Misura ogni partita da sola", una volta sola. I "Servizi in pausa" invece vogliono la conferma di Windows: partono se prima premi "Prepara il PC senza avviare il gioco".
+- **"Non dirmelo più".** Se un avviso esce sempre e non ti interessa, lo spegni da lì con un clic. Lo riaccendi in "Impostazioni".
+- **Scatti a ritmo fisso.** Se il gioco si ferma un attimo sempre alla stessa distanza, dopo due partite te lo dico. Se hai aperto un programma che legge i sensori con quello stesso passo, ti dico quale voce spegnere.
+- **Windows e gli altri giochi.** Se durante la partita Windows faceva la sua manutenzione, o avevi lasciato aperto un altro gioco, lo leggi alla fine.
+- **Memoria in partita.** Se si riempiva, leggi quali programmi ne tenevano di più.
+- **Resizable BAR, solo se ti serve.** Con una scheda NVIDIA guardo i giochi che hai: se nessuno lo usa, ti dico di lasciar stare il BIOS. In FiveM NVIDIA lo tiene spento.
+- **Impostazioni NVIDIA rimaste accese.** Una qualità alta forzata per tutti i giochi, il DLSS a grafica piena, RTX HDR: ti dico dove si tolgono. Lì guardo e basta, decidi tu.
+- **Logo nuovo.** È lo stesso nell'icona e nella finestra.
+
+Guasti che adesso riconosco (su un guasto vero non li ho ancora provati):
+
+- **Schermo attaccato via USB.** Può costare molti FPS, anche se giochi su un altro schermo.
+- **Un oggetto USB che si stacca mentre giochi.** Ti dico quale e quante volte.
+- **Windows 10 e controller tipo Xbox.** Ad alcuni, dopo un po', gli FPS crollano. Se hai quel controller trovi cosa provare.
+
+Cose che sbagliavo:
+
+- **"Processore sempre pronto".** Sui PC senza scheda video a parte adesso resta spento: poteva togliere corrente alla grafica.
+- **Ryzen 9 9900X e 9950X.** Ti toglievo punti per un consiglio su cui le prove non sono d'accordo. Adesso te lo dico e basta.
+- **Memoria molto veloce su Ryzen 3000 e 5000.** Sopra i 3800 di solito si guadagna poco o niente: adesso ti dico dove conviene fermarsi.
+
+Quando attivi la chiave, il servizio delle chiavi segna quel PC, come ha sempre fatto. Adesso da lì vedo anche su quanti PC c'è OkCapo. Niente nomi e niente file.
+
 ## 6.8
 
 Adesso gli avvisi te li spiego un passo alla volta, e dalle tue partite vedi se sono servita.

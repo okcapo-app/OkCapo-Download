@@ -58,7 +58,7 @@ All'inizio OkCapo ti chiede se deve pensare a tutto lei, e prima ti dice cosa fa
 
 ## Come si installa e come si toglie
 
-Si apre `OkCapo.exe`. Prima del primo controllo c'è una spunta, già messa, "Installa OkCapo e accendila col PC": se la lasci, OkCapo si copia in una cartella fissa, si mette nel menu Start e sul desktop e si accende col PC, con una piccola icona vicino all'orologio e senza finestre. Se la togli non installa niente. Si cambia quando vuoi da Impostazioni.
+Si apre `OkCapo.exe`. Prima del primo controllo ti dice cosa fa: quando premi avanti OkCapo si copia in una cartella fissa, si mette nel menu Start e sul desktop e da lì in poi si accende col PC, con una piccola icona vicino all'orologio e senza finestre. Se non vuoi che si accenda col PC, spegni "Accendi OkCapo col PC" in Impostazioni. Da lì puoi anche disinstallarla.
 
 Dalla 4.9 può aggiornarsi da sola: te lo chiede una volta, si cambia in Impostazioni, e lo fa solo a finestra chiusa, senza giochi aperti e quando nessuno sta usando il PC. Aspetta almeno sei ore da quando vede la versione nuova. Se la nuova non parte, rimette quella di prima. La volta dopo si apre sulla pagina "Novità", che dice cosa cambia in ogni versione.
 
@@ -70,7 +70,7 @@ Per toglierla: Impostazioni di OkCapo, poi "Disinstalla", oppure App installate 
 
 ## Privacy
 
-OkCapo non manda nomi, file o dati personali presi dal PC. Se metti una chiave, manda la chiave e un'impronta del PC: un numero che dice solo "è lo stesso di prima". Una volta al giorno chiede a questa pagina qual è l'ultima versione: è una spunta all'inizio, e si spegne in Impostazioni. Se lasci accesa la voce "Foto dei giochi", chiede ai negozi ufficiali le copertine che non trova sul PC: il negozio vede quale gioco è stato chiesto e, come ogni sito, il tuo indirizzo internet. Mai il tuo nome. C'è anche un conteggio anonimo, spento finché non lo accendi tu. Tutto è spiegato in [PRIVACY.md](PRIVACY.md).
+OkCapo non manda nomi, file o dati personali presi dal PC. Se metti una chiave, manda la chiave e un'impronta del PC: un numero che dice solo "è lo stesso di prima". Così chi fa OkCapo sa anche quanti PC ce l'hanno. Una volta al giorno chiede a questa pagina qual è l'ultima versione: è una spunta all'inizio, e si spegne in Impostazioni. Se lasci accesa la voce "Foto dei giochi", chiede ai negozi ufficiali le copertine che non trova sul PC: il negozio vede quale gioco è stato chiesto e, come ogni sito, il tuo indirizzo internet. Mai il tuo nome. C'è anche un conteggio anonimo di quanto usi l'app, spento finché non lo accendi tu in Impostazioni. Tutto è spiegato in [PRIVACY.md](PRIVACY.md).
 
 ## Licenza
 
@@ -109,11 +109,11 @@ What it does and doesn't do:
 - Checks controller, microphone and headphones: worn sticks, low battery, muted or quiet microphone. Your voice is not recorded.
 - Menu items and tiles can be moved, enlarged and hidden.
 - After a match it explains what went wrong, as far as it can be known: game crashes (from the Windows event log and FiveM's own crash files, read only after the fact), sudden power-offs and, only if you turn it on, network drops.
-- Starts with Windows (tray icon only) unless the user clears the box shown during setup.
+- Installs itself on first run and starts with Windows (tray icon only). It says so before doing it, and "Start OkCapo with the PC" in Settings turns it off.
 - Never disables antivirus, firewall, updates or other protections. Bundles no other software, shows no ads and never updates itself behind your back: it does so by itself only if you agreed (asked once, can be turned off in Settings), with its window closed and no game running, after checking the signature. Otherwise it tells you when a new version is out and installs it only when you press "Update".
 - Reads only the security status that Windows itself reports (for example, whether the antivirus is on). It does not scan for or exploit vulnerabilities.
 - Uninstall from the app's Settings page or from Windows "Installed apps". From there, close the OkCapo window first; at the end its folder opens and you move "OkCapo" to the Recycle Bin. The repairs made with Repair stay, but afterwards they can't be undone: if you want to undo one, go to History first.
-- Sends no names, files or personal data taken from the PC. If you enter a key, it sends the key and a fingerprint of the PC: a number that only says "it's the same one as before". Once a day it asks this GitHub page for the latest version number (a check box shown during setup, can be turned off). If the "Game pictures" box is left on, it asks the official stores (Steam, Epic, Microsoft, GOG) for game covers it does not find on the PC; the store sees which game was requested and the IP address, nothing else. An anonymous usage count is opt-in: see [PRIVACY.md](PRIVACY.md).
+- Sends no names, files or personal data taken from the PC. If you enter a key, it sends the key and a fingerprint of the PC: a number that only says "it's the same one as before". This also tells whoever makes OkCapo how many PCs have it. Once a day it asks this GitHub page for the latest version number (a check box shown during setup, can be turned off). If the "Game pictures" box is left on, it asks the official stores (Steam, Epic, Microsoft, GOG) for game covers it does not find on the PC; the store sees which game was requested and the IP address, nothing else. An anonymous usage count is opt-in: see [PRIVACY.md](PRIVACY.md).
 - Game names and pictures belong to their owners. OkCapo is not affiliated with or endorsed by Steam, Epic, Microsoft, Riot, Rockstar or others, and ships no game pictures.
 
 The rules of use are in [LICENSE](LICENSE): all rights reserved. Versions up to 5.2 keep the licence they were released under, GPL 3.0.
