@@ -8,7 +8,7 @@
 
 ## Scarica
 
-**[Scarica OkCapo](https://github.com/okcapo-app/OkCapo-Download/releases/latest/download/OkCapo.zip)** (file zip, poco più di 1 MB). Poi: clic destro sul file, "Estrai tutto", e apri `OkCapo.exe`.
+**[Scarica OkCapo](https://github.com/okcapo-app/OkCapo-Download/releases/latest/download/OkCapo.zip)** (file zip, circa 3 MB). Poi: clic destro sul file, "Estrai tutto", e apri `OkCapo.exe`.
 
 - **Windows può mostrare un avviso**, perché l'app non è ancora firmata. Se l'hai scaricata da questa pagina: "Ulteriori informazioni", poi "Esegui comunque".
 - **Se Windows la blocca del tutto** (Controllo intelligente delle app, modalità S) o l'antivirus dice che è un virus, non aprirla e lascia le protezioni accese. Se vuoi, segnalalo nella pagina [Issues](https://github.com/okcapo-app/OkCapo-Download/issues).
@@ -91,7 +91,7 @@ Le immagini e i nomi dei giochi sono dei loro proprietari. OkCapo non è collega
 
 After activation it works offline too. The key is checked again once a week, never while you play; if the service doesn't answer, OkCapo keeps working.
 
-**[Download OkCapo](https://github.com/okcapo-app/OkCapo-Download/releases/latest/download/OkCapo.zip)** (zip, just over 1 MB). Then right-click the file, "Extract All", and open `OkCapo.exe`.
+**[Download OkCapo](https://github.com/okcapo-app/OkCapo-Download/releases/latest/download/OkCapo.zip)** (zip, about 3 MB). Then right-click the file, "Extract All", and open `OkCapo.exe`.
 
 - **Windows may show a warning**, because the app isn't signed yet. If you downloaded it from this page: "More info", then "Run anyway".
 - **If Windows blocks it completely** (Smart App Control, S mode) or your antivirus says it's a virus, don't open it and leave your protections on. If you like, tell us in [Issues](https://github.com/okcapo-app/OkCapo-Download/issues).

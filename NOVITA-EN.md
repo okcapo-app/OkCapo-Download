@@ -1,5 +1,43 @@
 # What's new in OkCapo
 
+## 7.2
+
+A new reminder, for when you can still do something about it before you play.
+
+- **What's using up your processor.** If a program I know worked hard in at least two of your last matches, and it's still at it the next day, I remind you while you're not playing, so you have time to close it. Not interested? Press "Don't tell me again".
+
+## 7.1
+
+Three new checks for things an old guide, or an old BIOS, may have left on your PC.
+
+- **Short stutters on Ryzen.** If your BIOS is from before April 2022, the security chip can make the PC pause for a moment. I tell you in "Your BIOS", with the steps to update it. Don't turn the chip off: some games require it.
+- **A protection left off that stops VALORANT.** It's called CFG, and some guides turn it off for the whole PC. I show you how to turn it back on, one step at a time.
+- **Dangerous drivers no longer blocked.** Since 2022, Windows 11 blocks them by default: if someone turned that off, you'll see it. It's for security, it doesn't give FPS.
+
+OkCapo only reads these three things and tells you: it doesn't change them itself.
+
+## 7.0
+
+You can test whether one graphics setting really gives you FPS. And I look for things left on your PC that slow games down without you knowing.
+
+- **Test a game setting.** Not sure if lowering shadows helps? Stand still in one spot and switch them back and forth three times, 2 minutes each time. Then close the game: the report card tells you if you gained FPS, if it stutters less, if there's no visible difference or if I can't tell. You'll find it in "While you play". I only read the settings file, I don't go into the game. It doesn't work with some games: it depends on when they save their settings, and display settings and those that need a game restart can't be tested this way.
+- **A game that starts as if on an old Windows.** It's called compatibility: usually it was left by an old guide, or Windows suggested it after a launch that went wrong. I tell you, and almost always I remove it with one click. If the game won't start any more, you put it back from "History".
+- **Developer tools left on.** They check every piece of memory and slow down the game, or the whole PC.
+- **The game draws more pixels than your screen has.** That's extra work for the graphics card: I tell you how much and where to change it.
+- **Texture memory in FiveM.** If you raised "Extended Texture Budget" too far for your card's memory, you'll see it. On a light server, in my test, it changed nothing.
+- **More tricks on the Windows clock.** I recognise two more, with the steps to go back.
+- **Fixed:** you only read "PC ready" if I have really checked the PC. And I no longer tell you to turn off a leftover that carries the name of a protection.
+
+Things I can now spot (I haven't tried them on a PC like that yet):
+
+- **NVIDIA card with less power than factory.** Usually a program lowered it: I tell you where to put it back.
+- **11th generation Intel.** I tell you if the memory may run in half gear, and what to try in the BIOS.
+- **Core Ultra 200 on an old Windows.** A piece the processor needs in games is missing.
+- **An M.2 drive that takes lanes from the graphics card.** If the card runs at half width, I now mention this too.
+- **Old GIGABYTE Control Center.** With animated lights, versions from before late November 2026 can make games stutter on NVIDIA cards.
+
+I don't know yet how many FPS you gain by removing these: it depends on the game and the PC.
+
 ## 6.9
 
 I start with your PC and get the game ready however you open it. And I spot problems I used to miss.

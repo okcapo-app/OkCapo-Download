@@ -1,5 +1,43 @@
 # Novità di OkCapo
 
+## 7.2
+
+Un promemoria nuovo, per quando puoi ancora fare qualcosa prima di giocare.
+
+- **Chi ti ruba il processore.** Se un programma che conosco ha lavorato tanto in almeno due delle tue ultime partite, e il giorno dopo lavora ancora, te lo ricordo mentre non giochi: così fai in tempo a chiuderlo. Se non ti interessa, premi "Non dirmelo più".
+
+## 7.1
+
+Tre controlli nuovi su cose che una vecchia guida, o un BIOS vecchio, possono averti lasciato.
+
+- **Scatti brevi sui Ryzen.** Se il tuo BIOS è di prima di aprile 2022, il chip di sicurezza può far fermare il PC per un attimo. Te lo dico in "Il tuo BIOS", coi passi per aggiornarlo. Il chip non va spento: alcuni giochi lo chiedono.
+- **Una protezione spenta che ferma VALORANT.** Si chiama CFG, e certe guide la spengono su tutto il PC. Ti dico come riaccenderla, un passo alla volta.
+- **Driver pericolosi non più bloccati.** Windows 11, dal 2022, di fabbrica li ferma: se qualcuno ha spento il blocco, lo leggi. Serve alla sicurezza, non dà FPS.
+
+OkCapo queste tre cose le legge e te le dice: non le cambia lei.
+
+## 7.0
+
+Puoi provare se una voce della grafica ti dà davvero FPS. E cerco i freni rimasti sul PC senza che tu lo sappia.
+
+- **Prova una voce del gioco.** Non sai se abbassare le ombre ti serve? Stai fermo in un punto e cambiale avanti e indietro tre volte, 2 minuti per volta. Poi chiudi il gioco: nella pagella leggi se hai guadagnato FPS, se ci sono meno scatti, se non si vede differenza o se non si può dire. La trovi in "Mentre giochi". Leggo solo il file delle impostazioni, nel gioco non entro. Con qualche gioco non funziona: dipende da quando salva le impostazioni, e le voci dello schermo e quelle che vogliono il riavvio del gioco non si possono provare così.
+- **Un gioco che parte come su un Windows vecchio.** Si chiama compatibilità: di solito resta da una vecchia guida, o l'ha proposta Windows dopo un avvio andato male. Te lo dico, e quasi sempre la tolgo con un clic. Se il gioco non parte più, la rimetti dalla "Cronologia".
+- **Attrezzi da programmatore rimasti accesi.** Controllano ogni pezzo di memoria e rallentano il gioco, o tutto il PC.
+- **Il gioco disegna più punti del tuo schermo.** È lavoro in più per la scheda video: ti dico quanto e dove si cambia.
+- **Memoria per i disegni in FiveM.** Se hai alzato "Extended Texture Budget" troppo per la memoria della tua scheda, lo leggi. In un server leggero, nella mia prova, non cambiava niente.
+- **Altri trucchi sull'orologio di Windows.** Ne riconosco due in più, con i passi per tornare indietro.
+- **Corretto:** "PC pronto" lo leggi solo se il PC l'ho controllato davvero. E un avanzo col nome di una protezione non ti dico più di spegnerlo.
+
+Cose che adesso riconosco (su un PC così non le ho ancora provate):
+
+- **Scheda NVIDIA con meno corrente di quella di fabbrica.** Di solito l'ha abbassata un programma: ti dico dove si rimette.
+- **Intel di undicesima generazione.** Ti dico se la memoria può andare a mezza marcia, e cosa provare nel BIOS.
+- **Core Ultra 200 con un Windows vecchio.** Manca un pezzo che serve al processore nei giochi.
+- **Disco M.2 che toglie corsie alla scheda video.** Se la scheda va a metà, adesso ti dico anche questo.
+- **GIGABYTE Control Center vecchio.** Con le luci animate, le versioni prima di fine novembre 2026 possono far scattare i giochi sulle schede NVIDIA.
+
+Quanti FPS si guadagnano togliendo questi freni non lo so ancora: dipende dal gioco e dal PC.
+
 ## 6.9
 
 Mi accendo da sola col PC e preparo il gioco comunque lo apri. E vedo guasti che prima mi scappavano.
