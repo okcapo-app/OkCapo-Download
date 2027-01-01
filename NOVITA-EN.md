@@ -1,5 +1,29 @@
 # What's new in OkCapo
 
+## 7.4
+
+"While you play" is short now, and your key is checked in a different way.
+
+- **What you really touch is in view.** Whether I get the PC ready on my own, whether I measure your matches, and what's open right now. The rest is under "All settings": nothing was removed, and your choices stay as they were.
+- **One program, one row.** The same program could show up three times. Now it's there once, and you choose right there: Close, Leave or Never.
+- **Two new names.** "Start on its own" is now "Get the PC ready on its own". "Measure FPS" is now "Measure my matches", and it asks Windows for permission just once.
+- **Search finds them too.** Type "services" and I take you there.
+
+Your key is checked in a different way too.
+
+- **One more check, without getting in your way.** OkCapo asks the key service if your key is still good when you use a paid feature, and on its own once a day. On its own, never while you play. It sends the same things as before: the key and a fingerprint of the PC.
+- **Without internet it's good for 7 days.** Then you just need to connect for a moment. There was no time limit before. If our service is down, you get the same 7 days.
+- **Undoing always works,** even without internet and without a key.
+
+One fix too: the speed test button on the Network & Wi-Fi page used to open an Italian website. Now it opens Cloudflare's.
+
+If you install OkCapo now, two more things are different.
+
+- **A shorter first start.** What I never touch, what I change and what I look at: three lines, plus "Read it all" if you want the details. If you play, I ask what you play even without a key.
+- **A menu with 12 items instead of 17.** Related pages sit together, with two tabs at the top: "Cleanup" and "Startup", for example. Nothing is missing.
+
+Already have OkCapo? Your menu stays as it is. If you like the short one, turn it on in Customize, under "How many items".
+
 ## 7.2
 
 A new reminder, for when you can still do something about it before you play.

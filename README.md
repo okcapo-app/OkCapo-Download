@@ -23,7 +23,7 @@
 - **Con la chiave:** sistemare quello che si può da Windows, "Pensa a tutto tu", preparare i giochi, la prova "Cosa frena il tuo PC" e abbassare i processi. Se la misura è accesa, dopo ti dice con i tuoi numeri se è servito. Per BIOS e pezzi ti dice cosa fare, ma tocca a te. Una chiave vale per un PC e si mette nella pagina "La tua chiave". Se cambi PC, chi te l'ha venduta può liberarla.
 - **Sempre, anche senza chiave:** la Cronologia, annullare ogni modifica e disinstallare.
 
-Dopo l'attivazione funziona anche senza internet. La chiave viene ricontrollata una volta a settimana, mai mentre giochi; se il servizio non risponde, OkCapo continua a funzionare.
+La chiave viene ricontrollata quando usi una cosa a pagamento e una volta al giorno, mai da sola mentre giochi. Senza internet, o se il servizio non risponde, vale 7 giorni dall'ultimo controllo: poi basta collegarsi un momento.
 
 ## Cosa fa
 
@@ -89,7 +89,7 @@ Le immagini e i nomi dei giochi sono dei loro proprietari. OkCapo non è collega
 - **With a key:** fixing what can be fixed from Windows, "Take care of everything", getting games ready, the "What's holding your PC back" test and cutting down processes. If measuring is on, it then tells you with your own numbers whether it helped. For the BIOS and the parts it tells you what to do, but that part is up to you. One key works on one PC; if you change PC, whoever sold it to you can free it.
 - **Always, even without a key:** History, undoing every change and uninstalling.
 
-After activation it works offline too. The key is checked again once a week, never while you play; if the service doesn't answer, OkCapo keeps working.
+The key is checked again when you use a paid feature and once a day, never on its own while you play. Without internet, or if the service doesn't answer, it's good for 7 days from the last check: then you just need to connect for a moment.
 
 **[Download OkCapo](https://github.com/okcapo-app/OkCapo-Download/releases/latest/download/OkCapo.zip)** (zip, about 3 MB). Then right-click the file, "Extract All", and open `OkCapo.exe`.
 

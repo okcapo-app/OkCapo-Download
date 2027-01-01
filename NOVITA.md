@@ -1,5 +1,29 @@
 # Novità di OkCapo
 
+## 7.4
+
+"Mentre giochi" adesso è corta, e cambia come si ricontrolla la chiave.
+
+- **In vista c'è quello che tocchi davvero.** Se preparo il PC da sola, se misuro le partite e chi è aperto adesso. Il resto sta sotto "Tutte le voci": non ho tolto niente, e le tue scelte restano quelle.
+- **Un programma, una riga.** Prima lo stesso programma potevi trovarlo tre volte. Adesso c'è una volta sola, e scegli lì: Chiudi, Lascia o Mai.
+- **Due nomi cambiati.** "Parti da sola" si chiama "Prepara il PC da sola". "Misura gli FPS" si chiama "Misura le mie partite", e chiede il permesso a Windows una volta sola.
+- **Le trovi anche dalla ricerca.** Scrivi per esempio "servizi in pausa" e ti porto lì.
+
+Cambia anche come si ricontrolla la chiave.
+
+- **Un controllo in più, senza fartelo pesare.** OkCapo chiede al servizio delle chiavi se la tua vale ancora quando usi una cosa a pagamento, e da sola una volta al giorno. Da sola mai mentre giochi. Manda le stesse cose di prima: la chiave e un'impronta del PC.
+- **Senza internet vale 7 giorni.** Poi basta collegarsi un momento. Prima non c'era una scadenza. Se il nostro servizio è fermo, hai gli stessi 7 giorni.
+- **Annullare funziona sempre,** anche senza internet e senza chiave.
+
+Una correzione: se usi OkCapo in inglese, il pulsante della prova di velocità apriva un sito in italiano. Adesso apre quello di Cloudflare.
+
+Chi installa OkCapo adesso trova anche due cose diverse.
+
+- **Un primo avvio più corto.** Cosa non tocco mai, cosa cambio e cosa guardo: tre righe, e "Leggi tutto" per chi vuole i dettagli. A chi gioca chiedo a cosa gioca anche senza chiave.
+- **Un menu di 12 voci invece di 17.** Le pagine vicine stanno insieme, con due linguette in cima: per esempio "Pulizia" e "Avvio". Non manca niente.
+
+Hai già OkCapo? Il tuo menu resta com'è. Se ti piace quello corto lo accendi da Personalizza, in "Quante voci".
+
 ## 7.2
 
 Un promemoria nuovo, per quando puoi ancora fare qualcosa prima di giocare.
